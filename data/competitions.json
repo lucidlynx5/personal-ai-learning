@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T00:48:49Z",
+  "updatedAt": "2026-12-05T00:18:29Z",
   "updateIntervalDays": 2,
   "automation": {
     "status": "enabled",
     "taskId": "Automation_181c60c7f7bc81918524186435f17f0a",
-    "nextRunAt": "2026-12-05T08:00:00+08:00",
+    "nextRunAt": "2026-12-07T08:00:00+08:00",
     "lastRunStatus": "partial",
-    "lastAttemptAt": "2026-12-03T00:48:49Z",
+    "lastAttemptAt": "2026-12-05T00:18:29Z",
     "researchTarget": {
       "zh": "至少30条未过当前提交截止的相关机会；不得为数量编造或保留过期条目。",
       "en": "Target at least 30 relevant non-expired opportunities; never invent or retain expired entries to meet the number."
     }
   },
   "runSummary": {
-    "zh": "2026-12-03：新增5条：开平公共空间更新（政府原文）、Arizona ASLA作品奖（协会原文/表单），以及Roselle景观设计、Crowland防洪区总体规划、Tengah蓝绿咨询EOI（均partial，采购/附件获取未完全核实，报名unknown）。更新4条：Central Texas已读六页RFQ，明确5万美元专业服务上限、12月4日17时但时区未注明，解除报名未知；ASLA专业奖新明确2月14日23:59 PT；ICAAF官网明确报名关闭并补充开报日；Streetlife费用文字改为已结束报名。另12条核查关键日程/资格无事实变化，仅刷新lastChecked。检索含大陆、港澳台、欧洲、北美、其他亚洲及澳新，覆盖政府/协会/媒体/赛事四组，逐源范围非全量接入。Adamsdown–Splott已授标、普通施工养护等排除；Metuchen、台湾公告及FTS附件受阻；Noisy-le-Sec日期版本冲突、Le:Notre完整日程未核不充数。Roselle PDF10时优先于媒体15时、Crowland正文18日优先摘要19日，未知时区不虚构精确ISO时刻。累计未截止记录超过30，但含报名结束及未知，并非本轮全部重新核验或全可新报名；归档及旧时间保留。",
-    "en": "2026-12-03: Added 5: Kaiping public space renewal and Arizona ASLA project awards from primary sources; Roselle landscape design, Crowland flood storage masterplan and Tengah green/blue consultancy EOI are partial, with entry unknown because document access is unresolved. Updated 4: Central Texas six-page RFQ read, adding USD 50,000 professional services cap and 4 December at 17:00 with unstated zone, removing entry uncertainty; ASLA adds explicit 14 February at 23:59 PT; ICAAF confirms registration closed and opening date; Streetlife fees now refer to ended registration. Twelve other key date/eligibility checks unchanged, lastChecked only. Searches span mainland China, Hong Kong/Macao/Taiwan, Europe, North America, other Asia and Australia/NZ across four source groups; individual scopes are not full integration. Awarded Adamsdown–Splott and ordinary works/maintenance excluded. Metuchen, Taiwan notice and FTS attachments were inaccessible. Noisy-le-Sec deadline versions and Le:Notre's full calendar remain unresolved, not added. Roselle PDF 10:00 overrides media 15:00; Crowland body 18 December overrides summary 19 December. Unknown zones are not invented. Cumulative unexpired records exceed 30 but include closed registration and unknown entry; not all were reverified this run or open to new entrants. Archives and unchecked timestamps retained."
+    "zh": "12月5日新增4条：Amsterdam公共空间竞赛、Allentown公园设计、Bicester城镇中心规划、诸暨赵家镇设计采购；3条部分核实、1条转载线索，文件获取均待核，未标开放。复核20条既有记录；更新城市野生动物栖息地费率、Brugnera优惠及Streetlife交稿说明，其余事实无变化仅刷新核查时间。检索涵盖大陆、港澳台、欧洲、北美及亚洲其他地区，包含政府/公共业主、协会、媒体及赛事官网；并非所有目录全量接入。台湾/开平、TED及部分采购门户受阻；澳门及部分国家仅定向检索，未取得新可核正文。法国、爱尔兰及乌克兰另有线索，原文或分地区日期未核，不凑数收录。保留截止记录及未复核条目的既有事实。",
+    "en": "5 December:4 additions—Amsterdam public-realm competition, Allentown park design, Bicester town-centre masterplan and Zhuji Zhaojia design procurement. Three partially verified, one mirror lead; document access unknown, none labeled open. Rechecked20 existing entries; changed wildlife-habitat fees, Brugnera discount and Streetlife submission instructions; unchanged facts retain updatedAt. Searches covered mainland China, Hong Kong/Macao/Taiwan, Europe, North America and other Asia across government/public clients, associations, media and organizers; no claim of exhaustive directory integration. Taiwan/Kaiping, TED and some portals blocked; Macao and some countries had targeted searches only, without new verified bodies. French, Irish and Ukrainian leads lack original or regional-date verification and were excluded. Closed records and prior evidence retained."
   },
   "sources": [
     {
@@ -23,18 +23,18 @@
       "url": "https://landezine.com/",
       "kind": "media",
       "status": "checked",
-      "lastChecked": "2026-12-03T00:48:49Z",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "group": "media",
       "notes": {
-        "zh": "定向征集索引检索，见首尔/Streetlife及旧花园竞赛；非全量。",
-        "en": "Targeted calls search found Seoul, Streetlife and earlier garden calls; not exhaustive."
+        "zh": "已读最新征集，发现Amsterdam及Baranivka；后者官网受阻、分地区日期不明，未收录。非全量。",
+        "en": "Latest calls read; Amsterdam added. Baranivka organizer blocked and regional dates unresolved, so excluded. Not exhaustive."
       }
     },
     {
       "name": "World Landscape Architecture",
       "url": "https://worldlandscapearchitect.com/",
       "kind": "media",
-      "status": "checked",
+      "status": "planned",
       "lastChecked": "2026-12-03T00:48:49Z",
       "group": "media",
       "notes": {
@@ -58,7 +58,7 @@
       "name": "有方 · Archiposition",
       "url": "https://www.archiposition.com/",
       "kind": "media",
-      "status": "checked",
+      "status": "planned",
       "lastChecked": "2026-12-03T00:48:49Z",
       "group": "media",
       "notes": {
@@ -83,18 +83,18 @@
       "url": "https://streetlifedesigncompetition.com/",
       "kind": "official",
       "status": "checked",
-      "lastChecked": "2026-12-03T00:48:49Z",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "group": "organizer",
       "notes": {
-        "zh": "已读官网资格、费用及日程，报名11月30日结束，12月11日交稿不变。",
-        "en": "Official eligibility, fees and schedule read; registration closed 30 November, 11 December submission unchanged."
+        "zh": "已读本届征集与最新交稿说明，报名已结束。",
+        "en": "Current call and new submission instructions read; registration closed."
       }
     },
     {
       "name": "三宝树湿地竞赛官网",
       "url": "https://nm-spswcp.hk/en/design-competition/",
       "kind": "official",
-      "status": "checked",
+      "status": "planned",
       "lastChecked": "2026-12-03T00:48:49Z",
       "group": "organizer",
       "notes": {
@@ -107,11 +107,11 @@
       "url": "https://www.apld.org/landscape-design-awards-program",
       "kind": "association",
       "status": "checked",
-      "lastChecked": "2026-12-03T00:48:49Z",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "group": "association",
       "notes": {
-        "zh": "已读协会页面，2027开放、1月15日截止不变。",
-        "en": "Association call read; 2027 entries open and 15 January deadline unchanged."
+        "zh": "已读2027作品奖征集。",
+        "en": "2027 design awards call read."
       }
     },
     {
@@ -119,11 +119,11 @@
       "url": "https://www.icaaf.ca/competition",
       "kind": "official",
       "status": "checked",
-      "lastChecked": "2026-12-03T00:48:49Z",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "group": "organizer",
       "notes": {
-        "zh": "已读官网，现明确Registration is now closed；补充8月1日开报，交稿日期仍保留既有待核结论。",
-        "en": "Organizer explicitly says registration closed; 1 August opening added. Existing provisional submission date retained."
+        "zh": "已读波斯花园竞赛，尚待开报。",
+        "en": "Persian Garden call read; not yet open."
       }
     },
     {
@@ -131,11 +131,11 @@
       "url": "https://www.carre-des-jardiniers.com/",
       "kind": "official",
       "status": "checked",
-      "lastChecked": "2026-12-03T00:48:49Z",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "group": "organizer",
       "notes": {
-        "zh": "官网已读：12月31日申请截止、作品集3–5项、4队造园日程不变。",
-        "en": "Organizer call read; 31 December applications, portfolio and finalist garden process unchanged."
+        "zh": "已读2027花园设计师奖申请信息。",
+        "en": "2027 garden-design award application read."
       }
     },
     {
@@ -143,11 +143,11 @@
       "url": "https://www.ncasla.org/professional-and-student-awards",
       "kind": "association",
       "status": "checked",
-      "lastChecked": "2026-12-03T00:48:49Z",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "group": "association",
       "notes": {
-        "zh": "已读协会完整征集：1月8日17时EST，北卡资格不变。",
-        "en": "Association call read; 8 January at 17:00 EST and North Carolina eligibility unchanged."
+        "zh": "已读本届奖项征集，地域门槛保留。",
+        "en": "Current awards call read; regional eligibility retained."
       }
     },
     {
@@ -167,11 +167,11 @@
       "url": "https://www.chsla.org.cn/",
       "kind": "association",
       "status": "checked",
-      "lastChecked": "2026-12-03T00:48:49Z",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "group": "association",
       "notes": {
-        "zh": "定向学会征集索引检索，未取得新官方公告正文；不等于已接入。",
-        "en": "Targeted society-call index search; no new primary body obtained, no integration claimed."
+        "zh": "中文协会征集定向检索，未核得新可收录机会，非全量。",
+        "en": "Targeted Chinese association call search; no new verified entry. Not exhaustive."
       }
     },
     {
@@ -190,7 +190,7 @@
       "name": "gooood · 谷德",
       "url": "https://www.gooood.cn/",
       "kind": "media",
-      "status": "checked",
+      "status": "planned",
       "lastChecked": "2026-12-03T00:48:49Z",
       "group": "media",
       "notes": {
@@ -215,7 +215,7 @@
       "url": "https://www.wallpaper.com/",
       "kind": "media",
       "group": "media",
-      "status": "checked",
+      "status": "planned",
       "lastChecked": "2026-12-03T00:48:49Z",
       "notes": {
         "zh": "定向景观竞赛检索，未获得新可核实机会；非全站覆盖。",
@@ -228,10 +228,10 @@
       "kind": "association",
       "group": "association",
       "status": "checked",
-      "lastChecked": "2026-12-03T00:48:49Z",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "notes": {
-        "zh": "检索并已读2027专业奖官网：新明确2月14日23:59 PT，补充截止时区；其他组资格未逐页复查。",
-        "en": "2027 professional call read; explicit 14 February at 23:59 PT added. Category eligibility pages were not all reread."
+        "zh": "已读专业奖官网截止与要求。",
+        "en": "Professional awards official deadline and requirements read."
       }
     },
     {
@@ -240,10 +240,10 @@
       "kind": "association",
       "group": "association",
       "status": "checked",
-      "lastChecked": "2026-12-03T00:48:49Z",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "notes": {
-        "zh": "检索及Jellicoe入口已读，只显示提名开放；本轮未复核详情/附件，不刷新该条目。",
-        "en": "Search and Jellicoe landing read, showing nominations open. Details not rechecked; item timestamp unchanged."
+        "zh": "已读Jellicoe提名征集，非方案竞赛。",
+        "en": "Jellicoe nomination call read; not a design competition."
       }
     },
     {
@@ -252,10 +252,10 @@
       "kind": "association",
       "group": "association",
       "status": "checked",
-      "lastChecked": "2026-12-03T00:48:49Z",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "notes": {
-        "zh": "已读协会2027德国景观奖正文：1月25日截止及地域/费用不变。",
-        "en": "2027 prize association body read; 25 January, geographic restrictions and fees unchanged."
+        "zh": "已读德国景观奖资格及截止。",
+        "en": "German landscape prize eligibility and deadline read."
       }
     },
     {
@@ -263,7 +263,7 @@
       "url": "https://hta.org.uk/",
       "kind": "association",
       "group": "association",
-      "status": "checked",
+      "status": "planned",
       "lastChecked": "2026-12-03T00:48:49Z",
       "notes": {
         "zh": "已读APL Avenue官网：12月4日申请，会员及2.1万英镑+VAT造园补助不变。",
@@ -287,7 +287,7 @@
       "url": "https://www.aila.org.au/",
       "kind": "association",
       "group": "association",
-      "status": "checked",
+      "status": "planned",
       "lastChecked": "2026-12-03T00:48:49Z",
       "notes": {
         "zh": "定向2027征集检索，返回2026旧日程/结果，不作为新开放机会。",
@@ -299,7 +299,7 @@
       "url": "https://www.nzila.co.nz/",
       "kind": "association",
       "group": "association",
-      "status": "checked",
+      "status": "planned",
       "lastChecked": "2026-12-03T00:48:49Z",
       "notes": {
         "zh": "定向2027征集检索，仅见2026奖页与会员注册，不收过期奖或执业注册。",
@@ -324,10 +324,10 @@
       "kind": "association",
       "group": "association",
       "status": "checked",
-      "lastChecked": "2026-12-03T00:48:49Z",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "notes": {
-        "zh": "定向竞赛检索见West Hendon结果，排除结果公告。",
-        "en": "Targeted competition search found West Hendon results; results excluded."
+        "zh": "定向检索竞赛目录，未核得新可收录机会，非全量。",
+        "en": "Targeted competitions-directory search; no new verified call. Not exhaustive."
       }
     },
     {
@@ -335,7 +335,7 @@
       "url": "https://www.ccgp.gov.cn/",
       "kind": "official",
       "group": "government",
-      "status": "checked",
+      "status": "planned",
       "lastChecked": "2026-12-03T00:48:49Z",
       "notes": {
         "zh": "定向政府采购景观设计检索；未获得本轮可核实新官方全文，不声称全量访问。",
@@ -347,7 +347,7 @@
       "url": "https://www.ggzy.gov.cn/",
       "kind": "official",
       "group": "government",
-      "status": "checked",
+      "status": "planned",
       "lastChecked": "2026-12-03T00:48:49Z",
       "notes": {
         "zh": "定向公共资源设计检索，施工/养护和已过节点不充数。",
@@ -407,11 +407,11 @@
       "url": "https://ted.europa.eu/",
       "kind": "official",
       "group": "government",
-      "status": "checked",
-      "lastChecked": "2026-12-03T00:48:49Z",
+      "status": "blocked",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "notes": {
-        "zh": "定向欧盟景观采购检索，见既有Carton Avenue；未读取新TED全文。",
-        "en": "Targeted EU landscape procurement search found existing Carton Avenue; no new TED body read."
+        "zh": "TED公告触发机器人检查，未绕过；使用市政府正文与转载交叉核对。",
+        "en": "TED notice hit a robot check; no bypass. City body and mirror cross-checked."
       }
     },
     {
@@ -420,10 +420,10 @@
       "kind": "official",
       "group": "government",
       "status": "checked",
-      "lastChecked": "2026-12-03T00:48:49Z",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "notes": {
-        "zh": "定向爱尔兰公园景观检索，未读取新工作区；种植施工框架不作设计征集。",
-        "en": "Targeted Irish landscape procurement search; no new workspace read. Planting works framework not treated as design."
+        "zh": "定向检索景观主导设计采购，爱尔兰公园线索原文未核，未新增；非全量。",
+        "en": "Targeted landscape-led procurement search; Irish park leads lack original verification, not added. Not exhaustive."
       }
     },
     {
@@ -432,10 +432,10 @@
       "kind": "official",
       "group": "government",
       "status": "blocked",
-      "lastChecked": "2026-12-03T00:48:49Z",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "notes": {
-        "zh": "Find a Tender原公告及A-26442/26443附件访问失败；Crowland事实依据已读Sell2Wales，未称附件已核。",
-        "en": "FTS notice and A-26442/26443 attachments inaccessible; Crowland facts come from Sell2Wales, not unread attachments."
+        "zh": "Bicester原公告工具无法访问，Sell2Wales政府正文已读。",
+        "en": "Bicester original notice inaccessible in tool; Sell2Wales government body read."
       }
     },
     {
@@ -444,10 +444,10 @@
       "kind": "official",
       "group": "government",
       "status": "checked",
-      "lastChecked": "2026-12-03T00:48:49Z",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "notes": {
-        "zh": "已读Crowland全文，正文18日17:30优先于摘要19日；已读Adamsdown–Splott为已授标排除。另读TfL框架，未核采购包不新增。",
-        "en": "Crowland body read; 18 December at 17:30 overrides summary 19 December. Adamsdown–Splott is awarded and excluded. TfL framework read but pack unverified, not added."
+        "zh": "已读Lancashire、Erewash及Bicester政府正文；保留摘要日期冲突。",
+        "en": "Lancashire, Erewash and Bicester government bodies read; summary date conflicts retained."
       }
     },
     {
@@ -456,10 +456,10 @@
       "kind": "official",
       "group": "government",
       "status": "blocked",
-      "lastChecked": "2026-12-03T00:48:49Z",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "notes": {
-        "zh": "定向法语检索有新线索；Noisy-le-Sec BOAMP仅加载框架，未得正文，镜像新旧截止冲突不新增。",
-        "en": "French searches found leads; Noisy-le-Sec BOAMP displayed only a shell. Mirror deadline versions conflict; not added."
+        "zh": "定向检索法国景观采购，Angoulême摘要日期冲突，原公告无法打开，未新增。",
+        "en": "Targeted French landscape procurement search; Angoulême excerpt dates conflict and original notice inaccessible, not added."
       }
     },
     {
@@ -467,7 +467,7 @@
       "url": "https://www.service.bund.de/",
       "kind": "official",
       "group": "government",
-      "status": "checked",
+      "status": "planned",
       "lastChecked": "2026-12-03T00:48:49Z",
       "notes": {
         "zh": "定向联邦采购景观设计索引检索，未取得新采购原文；招聘排除。",
@@ -479,7 +479,7 @@
       "url": "https://www.tenders.gov.au/",
       "kind": "official",
       "group": "government",
-      "status": "checked",
+      "status": "planned",
       "lastChecked": "2026-12-03T00:48:49Z",
       "notes": {
         "zh": "定向AusTender设计咨询检索，未得新相关原文；地方施工养护结果不充数。",
@@ -491,7 +491,7 @@
       "url": "https://sam.gov/",
       "kind": "official",
       "group": "government",
-      "status": "checked",
+      "status": "planned",
       "lastChecked": "2026-12-03T00:48:49Z",
       "notes": {
         "zh": "定向SAM景观设计采购检索，未取得新相关原公告；招聘/无关多专业包排除。",
@@ -504,10 +504,10 @@
       "kind": "official",
       "group": "government",
       "status": "checked",
-      "lastChecked": "2026-12-03T00:48:49Z",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "notes": {
-        "zh": "已读12月3日GeBIZ目录发现Tengah EOI；详情链接跳回空目录，完整资格及采购文件未获，不等于全量接口。",
-        "en": "3 December GeBIZ listing read, finding Tengah EOI. Detail redirected to empty listing; documents unavailable, not full API coverage."
+        "zh": "已读本日公开目录，未取得新相关公告，不能据此判断既有项目撤销。",
+        "en": "Today's public directory read; no new relevant notice obtained, not proof of prior-project cancellation."
       }
     },
     {
@@ -515,11 +515,11 @@
       "url": "https://www.archiolcompetitions.com/",
       "kind": "official",
       "group": "organizer",
-      "status": "planned",
-      "lastChecked": "2026-11-23T00:11:03Z",
+      "status": "checked",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "notes": {
-        "zh": "本轮未单独复查。此前记录：本轮未单独复查；保留原事实、此前受阻状态（如有）及核查时间。",
-        "en": "Not individually rechecked this run. Prior record: Not individually rechecked this run; prior facts, blocked status if applicable and check time retained."
+        "zh": "复核四个已收录概念竞赛日程与费率，非全站扫描。",
+        "en": "Four indexed ideas calls checked for dates and fees; not a site-wide scan."
       }
     },
     {
@@ -563,7 +563,7 @@
       "url": "https://geaugaparkdistrict.org/about-gpd/planning/",
       "kind": "official",
       "group": "government",
-      "status": "checked",
+      "status": "planned",
       "lastChecked": "2026-12-03T00:48:49Z",
       "notes": {
         "zh": "公园局公告及六页RFQ已读，12月8日15:30、资格与名录条件不变。",
@@ -575,7 +575,7 @@
       "url": "https://centraltexasgcd.org/",
       "kind": "official",
       "group": "government",
-      "status": "checked",
+      "status": "planned",
       "lastChecked": "2026-12-03T00:48:49Z",
       "notes": {
         "zh": "已读六页RFQ，补充12月4日17时（未列时区）、5万美元设计服务上限与另一施工预算；解除报名未知。",
@@ -624,10 +624,10 @@
       "kind": "official",
       "group": "government",
       "status": "checked",
-      "lastChecked": "2026-12-03T00:48:49Z",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "notes": {
-        "zh": "已读首尔市政府公告，12月7–9日16时KST窗口不变。",
-        "en": "Seoul government notice read; 7–9 December at 16:00 KST window unchanged."
+        "zh": "已读首尔花园政府征集。",
+        "en": "Seoul garden government call read."
       }
     },
     {
@@ -672,10 +672,10 @@
       "kind": "official",
       "group": "government",
       "status": "blocked",
-      "lastChecked": "2026-12-03T00:48:49Z",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "notes": {
-        "zh": "台湾产业园区已有公告本轮无法读取，事实与条目核查时间保留。",
-        "en": "Existing Taiwan industrial park notice inaccessible this run; facts and item timestamp retained."
+        "zh": "台湾采购原站本轮无法读取，既有事实不变。",
+        "en": "Taiwan procurement source unreadable this run; prior facts retained."
       }
     },
     {
@@ -683,11 +683,11 @@
       "url": "https://www.tdri.org.tw/",
       "kind": "official",
       "group": "organizer",
-      "status": "planned",
-      "lastChecked": "2026-11-15T00:15:26Z",
+      "status": "blocked",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "notes": {
-        "zh": "本轮未单独复查。此前记录：本轮未单独复查；保留原事实、此前受阻状态（如有）及核查时间。",
-        "en": "Not individually rechecked this run. Prior record: Not individually rechecked this run; prior facts, blocked status if applicable and check time retained."
+        "zh": "未取得台湾设计研究院可核正文，不刷新记录。",
+        "en": "Taiwan Design Research Institute body unavailable; records not refreshed."
       }
     },
     {
@@ -731,7 +731,7 @@
       "url": "https://www.americanrivers.org/",
       "kind": "official",
       "group": "organizer",
-      "status": "checked",
+      "status": "planned",
       "lastChecked": "2026-12-03T00:48:49Z",
       "notes": {
         "zh": "已读原公告及RFQ关键章节，1月15日23:59 PST交稿、12月4日仅提问截止不变。",
@@ -743,11 +743,11 @@
       "url": "https://www.bostonplans.org/procurement/procurement-portal",
       "kind": "official",
       "group": "government",
-      "status": "planned",
-      "lastChecked": "2026-11-17T00:55:00Z",
+      "status": "checked",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "notes": {
-        "zh": "本轮未单独复查。此前记录：本轮未单独复查；保留原事实、此前受阻状态（如有）及核查时间。",
-        "en": "Not individually rechecked this run. Prior record: Not individually rechecked this run; prior facts, blocked status if applicable and check time retained."
+        "zh": "已读Shipyard Park政府征集及截止。",
+        "en": "Shipyard Park government call and deadline read."
       }
     },
     {
@@ -791,7 +791,7 @@
       "url": "https://www.gzns.gov.cn/",
       "kind": "official",
       "group": "government",
-      "status": "checked",
+      "status": "planned",
       "lastChecked": "2026-12-03T00:48:49Z",
       "notes": {
         "zh": "已读南沙政府原公告，12月4日18时文件获取、24时资格提案及资格不变；本轮未重读108页附件。",
@@ -875,11 +875,11 @@
       "url": "https://procontract.due-north.com/",
       "kind": "official",
       "group": "government",
-      "status": "planned",
-      "lastChecked": "2026-11-21T00:38:29Z",
+      "status": "checked",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "notes": {
-        "zh": "本轮未单独复查。此前记录：本轮未单独复查；保留原事实、此前受阻状态（如有）及核查时间。",
-        "en": "Not individually rechecked this run. Prior record: Not individually rechecked this run; prior facts, blocked status if applicable and check time retained."
+        "zh": "已读Erewash公开采购记录，完整文件仍须门户操作。",
+        "en": "Erewash public procurement record read; full pack still requires portal steps."
       }
     },
     {
@@ -947,11 +947,11 @@
       "url": "https://www.hellotender.eu/",
       "kind": "media",
       "group": "media",
-      "status": "planned",
-      "lastChecked": "2026-11-29T00:26:25Z",
+      "status": "checked",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "notes": {
-        "zh": "本轮未单独复查。此前记录：本轮未单独复查；保留原事实、此前受阻状态（如有）及核查时间。",
-        "en": "Not individually rechecked this run. Prior record: Not individually rechecked this run; prior facts, blocked status if applicable and check time retained."
+        "zh": "已读Kraaiennest转载，精确时刻来源为转载。",
+        "en": "Kraaiennest mirror read; exact cutoff time comes from mirror."
       }
     },
     {
@@ -1020,10 +1020,10 @@
       "kind": "official",
       "group": "government",
       "status": "checked",
-      "lastChecked": "2026-12-03T00:48:49Z",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "notes": {
-        "zh": "已读雄安政府完整原文，12月7日报名、1月21日交稿及资格不变。",
-        "en": "Government body read; 7 December registration, 21 January submission and eligibility unchanged."
+        "zh": "已读雄安水乡征集，报名及交稿分开保留。",
+        "en": "Xiongan call read; registration and submission separated."
       }
     },
     {
@@ -1103,11 +1103,11 @@
       "url": "https://festivaldesarchitecturesvives.com/",
       "kind": "official",
       "group": "organizer",
-      "status": "planned",
-      "lastChecked": "2026-11-29T00:26:25Z",
+      "status": "checked",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "notes": {
-        "zh": "本轮未单独复查。此前记录：本轮未单独复查；保留原事实、此前受阻状态（如有）及核查时间。",
-        "en": "Not individually rechecked this run. Prior record: Not individually rechecked this run; prior facts, blocked status if applicable and check time retained."
+        "zh": "已读本届庭院装置征集。",
+        "en": "Current courtyard installation call read."
       }
     },
     {
@@ -1152,10 +1152,10 @@
       "kind": "media",
       "group": "media",
       "status": "checked",
-      "lastChecked": "2026-12-03T00:48:49Z",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "notes": {
-        "zh": "已读Roselle索引及托管政府RFQ，发现摘要15时与PDF10时冲突，采用PDF并标partial。",
-        "en": "Roselle index and government RFQ mirror read; summary 15:00 conflicts with PDF 10:00, PDF preferred with partial verification."
+        "zh": "已读Allentown线索及政府RFP托管副本，复核Leander转载；原门户受限。",
+        "en": "Allentown lead and hosted government RFP read, plus Leander mirror; original portals limited."
       }
     },
     {
@@ -1175,11 +1175,11 @@
       "url": "https://www.terravivacompetitions.com/",
       "kind": "official",
       "group": "organizer",
-      "status": "planned",
-      "lastChecked": "2026-12-01T00:24:54Z",
+      "status": "checked",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "notes": {
-        "zh": "本轮未单独复查。此前记录：已读Brugnera官网，邮件收集式简章只显示入口未取得PDF；上传维护和币种冲突保留。",
-        "en": "Not individually rechecked this run. Prior record: Brugnera site read; email-gated brief entry only,noPDFobtained; upload maintenance/currency conflict retained."
+        "zh": "已读Brugnera日程、费率及新增早期优惠，简章未取得。",
+        "en": "Brugnera dates, fees and new early discount read; brief not obtained."
       }
     },
     {
@@ -1199,11 +1199,11 @@
       "url": "https://www.kaiping.gov.cn/kpszrzyj/",
       "kind": "official",
       "group": "government",
-      "status": "checked",
-      "lastChecked": "2026-12-03T00:48:49Z",
+      "status": "blocked",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "notes": {
-        "zh": "目录及竞赛完整原文已读；附件未读。",
-        "en": "Directory and complete competition body read; site attachments unread."
+        "zh": "开平原公告本轮无法访问，保留上轮事实及核查时间。",
+        "en": "Kaiping notice inaccessible this run; prior facts and item check time retained."
       }
     },
     {
@@ -1211,7 +1211,7 @@
       "url": "https://www.boroughofroselle.com/_how_do_i/apply_for/bid_opportunities.php",
       "kind": "official",
       "group": "government",
-      "status": "checked",
+      "status": "planned",
       "lastChecked": "2026-12-03T00:48:49Z",
       "notes": {
         "zh": "目录已读；原PDF403，托管副本已读，不能声称直接读取原下载。",
@@ -1223,7 +1223,7 @@
       "url": "https://www.azasla.org/",
       "kind": "association",
       "group": "association",
-      "status": "checked",
+      "status": "planned",
       "lastChecked": "2026-12-03T00:48:49Z",
       "notes": {
         "zh": "2027征集正文及提交表单已读；未提交任何表单。",
@@ -1252,6 +1252,78 @@
       "notes": {
         "zh": "大学介绍及简章前半已读，后续读取出现验证；未核完整交稿日程，暂不新增。",
         "en": "University introduction and first brief sections read; later access blocked. Full submission calendar unverified, not added."
+      }
+    },
+    {
+      "name": "Amsterdam市政府",
+      "url": "https://www.amsterdam.nl/",
+      "kind": "official",
+      "group": "government",
+      "status": "checked",
+      "lastChecked": "2026-12-05T00:18:29Z",
+      "notes": {
+        "zh": "已读Kraaiennest征集正文；TenderNed文件未取得。",
+        "en": "Kraaiennest city call read; TenderNed documents not obtained."
+      }
+    },
+    {
+      "name": "TenderNed",
+      "url": "https://www.tenderned.nl/",
+      "kind": "official",
+      "group": "government",
+      "status": "blocked",
+      "lastChecked": "2026-12-05T00:18:29Z",
+      "notes": {
+        "zh": "公告未返回可读正文，不宣称已读文件。",
+        "en": "Notice returned no readable body; documents not read."
+      }
+    },
+    {
+      "name": "PennBid",
+      "url": "https://pennbid.bonfirehub.com/",
+      "kind": "official",
+      "group": "government",
+      "status": "blocked",
+      "lastChecked": "2026-12-05T00:18:29Z",
+      "notes": {
+        "zh": "Allentown门户不可访问，仅已读政府RFP第三方托管副本。",
+        "en": "Allentown portal inaccessible; government RFP read on third-party host only."
+      }
+    },
+    {
+      "name": "EU Supply英国",
+      "url": "https://uk.eu-supply.com/",
+      "kind": "official",
+      "group": "government",
+      "status": "blocked",
+      "lastChecked": "2026-12-05T00:18:29Z",
+      "notes": {
+        "zh": "Bicester文件门户不可访问。",
+        "en": "Bicester document portal inaccessible."
+      }
+    },
+    {
+      "name": "乙方宝",
+      "url": "https://www.yfbzb.com/",
+      "kind": "media",
+      "group": "media",
+      "status": "checked",
+      "lastChecked": "2026-12-05T00:18:29Z",
+      "notes": {
+        "zh": "已读诸暨赵家镇转载可见正文，附件及部分信息受限，未绕过。",
+        "en": "Visible Zhuji Zhaojia mirror read; attachments and some information restricted, no bypass."
+      }
+    },
+    {
+      "name": "INSPIRELI",
+      "url": "https://www.inspireli.com/",
+      "kind": "official",
+      "group": "organizer",
+      "status": "blocked",
+      "lastChecked": "2026-12-05T00:18:29Z",
+      "notes": {
+        "zh": "Baranivka网页无法访问，直接请求亦403；分地区截止未核，未收录。",
+        "en": "Baranivka page inaccessible; direct request also403. Regional deadlines unresolved, not indexed."
       }
     }
   ],
@@ -1419,8 +1491,8 @@
         "en": "First prize €7,000"
       },
       "notes": {
-        "zh": "纯概念竞赛，不承诺落地。官方未在本页注明截止时刻与时区。",
-        "en": "Conceptual only; no implementation. Cutoff time and timezone are not stated on this page."
+        "zh": "报名已结束，仅已报名团队可在12月11日前交稿。最新说明要求用指定空文件夹整理材料并压缩，通过WeTransfer发送至指定邮箱。纯概念竞赛，不承诺落地；截止时刻和时区未注明。",
+        "en": "Registration closed; registered teams may submit by11 December. New instructions require supplied folders, packaged as a ZIP and sent by WeTransfer to the designated email. Concept only; no implementation commitment. Cutoff time/timezone unstated."
       },
       "sources": [
         {
@@ -1432,8 +1504,8 @@
       ],
       "verification": "official",
       "firstSeen": "2026-11-11T04:49:26Z",
-      "updatedAt": "2026-12-03T00:48:49Z",
-      "lastChecked": "2026-12-03T00:48:49Z",
+      "updatedAt": "2026-12-05T00:18:29Z",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "opportunityType": "competition",
       "reviewMethod": "full-text"
     },
@@ -1495,7 +1567,7 @@
       "verification": "partial",
       "firstSeen": "2026-11-11T04:49:26Z",
       "updatedAt": "2026-12-03T00:48:49Z",
-      "lastChecked": "2026-12-03T00:48:49Z",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "opportunityType": "competition",
       "reviewMethod": "full-text"
     },
@@ -1563,7 +1635,7 @@
       "verification": "official",
       "firstSeen": "2026-11-11T04:49:26Z",
       "updatedAt": "2026-11-27T00:14:19Z",
-      "lastChecked": "2026-12-03T00:48:49Z",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "opportunityType": "competition",
       "reviewMethod": "full-text"
     },
@@ -1619,7 +1691,7 @@
       "verification": "official",
       "firstSeen": "2026-11-11T04:49:26Z",
       "updatedAt": "2026-11-11T04:49:26Z",
-      "lastChecked": "2026-12-03T00:48:49Z",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "opportunityType": "competition"
     },
     {
@@ -1674,7 +1746,7 @@
       "verification": "official",
       "firstSeen": "2026-11-11T04:49:26Z",
       "updatedAt": "2026-11-15T00:15:26Z",
-      "lastChecked": "2026-12-03T00:48:49Z",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "opportunityType": "award",
       "reviewMethod": "full-text"
     },
@@ -1742,7 +1814,7 @@
       "verification": "official",
       "firstSeen": "2026-11-11T04:49:26Z",
       "updatedAt": "2026-11-15T00:15:26Z",
-      "lastChecked": "2026-12-03T00:48:49Z",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "opportunityType": "award",
       "reviewMethod": "full-text"
     },
@@ -2038,7 +2110,7 @@
       "verification": "official",
       "firstSeen": "2026-11-11T22:34:06Z",
       "updatedAt": "2026-11-19T00:59:17Z",
-      "lastChecked": "2026-12-03T00:48:49Z",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "opportunityType": "award",
       "reviewMethod": "full-text"
     },
@@ -2150,7 +2222,7 @@
       "verification": "official",
       "firstSeen": "2026-11-11T22:34:06Z",
       "updatedAt": "2026-11-27T00:14:19Z",
-      "lastChecked": "2026-11-27T00:14:19Z",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "opportunityType": "nomination",
       "reviewMethod": "full-text"
     },
@@ -2206,7 +2278,7 @@
       "verification": "official",
       "firstSeen": "2026-11-11T22:34:06Z",
       "updatedAt": "2026-11-17T00:55:00Z",
-      "lastChecked": "2026-11-17T00:55:00Z",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "opportunityType": "competition",
       "reviewMethod": "full-text"
     },
@@ -2262,7 +2334,7 @@
       "verification": "official",
       "firstSeen": "2026-11-11T22:34:06Z",
       "updatedAt": "2026-11-21T00:38:29Z",
-      "lastChecked": "2026-11-21T00:38:29Z",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "opportunityType": "competition",
       "reviewMethod": "full-text"
     },
@@ -2318,7 +2390,7 @@
       "verification": "official",
       "firstSeen": "2026-11-11T22:34:06Z",
       "updatedAt": "2026-11-23T00:11:03Z",
-      "lastChecked": "2026-11-23T00:11:03Z",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "opportunityType": "competition",
       "reviewMethod": "full-text"
     },
@@ -2352,8 +2424,8 @@
       "timezone": "UTC",
       "fee": "paid",
       "feeText": {
-        "zh": "当前阶段 US$19，后续阶段涨价",
-        "en": "Current stage US$19; higher fees at later stages"
+        "zh": "12月5–18日US$24；12月19日–1月4日28；1月5–18日32。晚期37未填日期，须确认。",
+        "en": "USD24 on5–18 December;28 on19 December–4 January;32 on5–18 January. Late fee37 has no dates; confirm with organizer."
       },
       "prize": {
         "zh": "出版、证书及评审反馈；不承诺固定现金奖金",
@@ -2373,8 +2445,8 @@
       ],
       "verification": "official",
       "firstSeen": "2026-11-11T22:34:06Z",
-      "updatedAt": "2026-11-11T22:34:06Z",
-      "lastChecked": "2026-11-11T22:34:06Z",
+      "updatedAt": "2026-12-05T00:18:29Z",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "opportunityType": "competition",
       "reviewMethod": "full-text"
     },
@@ -4056,7 +4128,7 @@
       },
       "firstSeen": "2026-11-17T00:55:00Z",
       "updatedAt": "2026-11-17T00:55:00Z",
-      "lastChecked": "2026-11-17T00:55:00Z",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "id": "boston-shipyard-park-design-2026",
       "category": "project",
       "region": "international",
@@ -4706,7 +4778,7 @@
       "reviewMethod": "full-text",
       "firstSeen": "2026-11-21T00:38:29Z",
       "updatedAt": "2026-11-21T00:38:29Z",
-      "lastChecked": "2026-11-21T00:38:29Z",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "id": "erewash-green-space-strategy-2026",
       "title": {
         "zh": "Erewash地方绿地评估与策略",
@@ -4955,7 +5027,7 @@
       ],
       "firstSeen": "2026-11-23T00:11:03Z",
       "updatedAt": "2026-12-03T00:48:49Z",
-      "lastChecked": "2026-12-03T00:48:49Z",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "reviewMethod": "full-text",
       "category": "award",
       "region": "international",
@@ -5278,7 +5350,7 @@
       ],
       "firstSeen": "2026-11-27T00:14:19Z",
       "updatedAt": "2026-11-27T00:14:19Z",
-      "lastChecked": "2026-12-03T00:48:49Z",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "reviewMethod": "full-text",
       "id": "xiongan-water-village-design-2026",
       "category": "project",
@@ -5397,7 +5469,7 @@
       ],
       "firstSeen": "2026-11-27T00:14:19Z",
       "updatedAt": "2026-11-27T00:14:19Z",
-      "lastChecked": "2026-11-27T00:14:19Z",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "reviewMethod": "full-text",
       "id": "lancashire-landscape-framework-2026",
       "category": "project",
@@ -5460,7 +5532,7 @@
       ],
       "firstSeen": "2026-11-27T00:14:19Z",
       "updatedAt": "2026-12-01T00:24:54Z",
-      "lastChecked": "2026-12-01T00:24:54Z",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "reviewMethod": "full-text",
       "id": "leander-landscape-design-analysis-2026",
       "category": "project",
@@ -5542,7 +5614,7 @@
       ],
       "firstSeen": "2026-11-29T00:26:25Z",
       "updatedAt": "2026-11-29T00:26:25Z",
-      "lastChecked": "2026-11-29T00:26:25Z",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "reviewMethod": "full-text",
       "id": "fav-courtyard-installations-2027",
       "category": "project",
@@ -5847,16 +5919,16 @@
       "timezone": "Europe/Rome",
       "fee": "paid",
       "feeText": {
-        "zh": "单次报名早期89欧元，标准109、晚期139，含VAT；阶段边界分别1月15日、3月5日及3月26日15时CET。",
-        "en": "Single entry EUR89early,109standard,139late incl.VAT; stage boundaries15January,5March,26March15:00CET."
+        "zh": "单次早期89欧元、标准109、晚期139，含VAT；边界为1月15日、3月5日、3月26日15时CET。新增早期15%优惠至12月9日，代码BRU15XTVC，优惠截止时刻未注明。",
+        "en": "Single entry EUR89 early,109 standard,139 late incl.VAT; boundaries15 January,5 March and26 March15:00 CET. New early15% discount through9 December, code BRU15XTVC; promo cutoff time unstated."
       },
       "eligibilityTags": [
         "open",
         "student"
       ],
       "firstSeen": "2026-12-01T00:24:54Z",
-      "updatedAt": "2026-12-01T00:24:54Z",
-      "lastChecked": "2026-12-01T00:24:54Z",
+      "updatedAt": "2026-12-05T00:18:29Z",
+      "lastChecked": "2026-12-05T00:18:29Z",
       "reviewMethod": "full-text",
       "id": "brugnera-futura-2027",
       "category": "concept",
@@ -6220,6 +6292,270 @@
           "url": "https://www.azasla.org/awardssubmittal",
           "kind": "official",
           "group": "association"
+        }
+      ]
+    },
+    {
+      "category": "project",
+      "opportunityType": "competition",
+      "region": "international",
+      "eligibilityTags": [
+        "qualified"
+      ],
+      "registrationOpens": "2026-11-09",
+      "registrationDeadline": "2026-12-14T14:00:00+01:00",
+      "timezone": "Europe/Amsterdam",
+      "fee": "unknown",
+      "feeText": {
+        "zh": "费用未核实，不视为免费。",
+        "en": "Fees unverified; not assumed free."
+      },
+      "verification": "partial",
+      "entryStatus": "unknown",
+      "reviewMethod": "full-text",
+      "firstSeen": "2026-12-05T00:18:29Z",
+      "updatedAt": "2026-12-05T00:18:29Z",
+      "lastChecked": "2026-12-05T00:18:29Z",
+      "id": "amsterdam-kraaiennest-oba-next-2026",
+      "title": {
+        "zh": "阿姆斯特丹Kraaiennest公共空间与OBA Next设计竞赛",
+        "en": "Amsterdam Kraaiennest Public Realm and OBA Next Competition"
+      },
+      "originalTitle": "Het Nieuwe Hart van Kraaiennest met OBA Next",
+      "location": {
+        "zh": "荷兰 · 阿姆斯特丹Zuidoost",
+        "en": "Amsterdam Zuidoost, Netherlands"
+      },
+      "summary": {
+        "zh": "片区更新结合约9万平方米公共空间、图书馆及共享设施，征集综合设计团队。",
+        "en": "District regeneration with approximately90,000m² of public realm, library and shared facilities; integrated design teams sought."
+      },
+      "eligibility": {
+        "zh": "团队涵盖建筑、景观与室内设计；荷兰语提交。详细业绩、财务及注册资格须核TenderNed文件。",
+        "en": "Architecture, landscape and interior design team; Dutch submissions. Detailed experience, financial and registration criteria require TenderNed documents."
+      },
+      "prize": {
+        "zh": "入围设计阶段每团队报酬10万欧元，非现金奖项或保证委托。",
+        "en": "EUR100,000 design-stage remuneration per shortlisted team; not a cash prize or guaranteed commission."
+      },
+      "notes": {
+        "zh": "市政府正文确认12月14日申请截止；14:00及CET来自HelloTender转载。TenderNed文件未读，新登记状态未知。此为首轮参与申请，非2027年6月最终方案截止。",
+        "en": "City body confirms14 December applications;14:00 CET comes from HelloTender mirror. TenderNed documents unread; new-entry access unknown. This is the first-stage request, not the June2027 final design deadline."
+      },
+      "submissionDeadline": "2026-12-14T14:00:00+01:00",
+      "sources": [
+        {
+          "name": "Amsterdam市政府 / City call",
+          "url": "https://www.amsterdam.nl/internationale-prijsvraag-kraaiennest/",
+          "kind": "official",
+          "group": "government"
+        },
+        {
+          "name": "TenderNed（文件未读）",
+          "url": "https://www.tenderned.nl/aankondigingen/overzicht/448506",
+          "kind": "official",
+          "group": "government"
+        },
+        {
+          "name": "HelloTender转载",
+          "url": "https://www.hellotender.eu/nl/aanbestedingen/ai-2026-0108-het-nieuwe-hart-van-kraaiennest-met-779293-2026",
+          "kind": "media",
+          "group": "media"
+        },
+        {
+          "name": "Landezine报道",
+          "url": "https://landezine.com/call-amsterdam-seeks-design-teams-for-oba-next-and-the-new-heart-of-kraaiennest/",
+          "kind": "media",
+          "group": "media"
+        }
+      ]
+    },
+    {
+      "category": "project",
+      "opportunityType": "tender",
+      "region": "international",
+      "eligibilityTags": [
+        "qualified"
+      ],
+      "registrationOpens": null,
+      "registrationDeadline": null,
+      "timezone": null,
+      "fee": "unknown",
+      "feeText": {
+        "zh": "费用未核实，不视为免费。",
+        "en": "Fees unverified; not assumed free."
+      },
+      "verification": "partial",
+      "entryStatus": "unknown",
+      "reviewMethod": "full-text",
+      "firstSeen": "2026-12-05T00:18:29Z",
+      "updatedAt": "2026-12-05T00:18:29Z",
+      "lastChecked": "2026-12-05T00:18:29Z",
+      "id": "allentown-fountain-park-design-2026",
+      "title": {
+        "zh": "Allentown Fountain Park公园设计采购",
+        "en": "Allentown Fountain Park Design RFP"
+      },
+      "originalTitle": "RFP2026-86 Fountain Park Design",
+      "location": {
+        "zh": "美国 · 宾夕法尼亚州Allentown",
+        "en": "Allentown, Pennsylvania, USA"
+      },
+      "summary": {
+        "zh": "公园概念深化及公众参与，涵盖绿色基础设施、洪泛区、自然步道及游乐设施，并含体育建筑。",
+        "en": "Park concept refinement and engagement covering green infrastructure, floodplain, nature trails and play facilities, alongside a sports building."
+      },
+      "eligibility": {
+        "zh": "主顾问须具土木/场地工程经验；团队至少含宾州注册景观师及社区规划/公众参与专家。",
+        "en": "Prime needs civil/site engineering expertise; team must include a Pennsylvania-licensed landscape architect and community planning/engagement specialist."
+      },
+      "prize": {
+        "zh": "咨询服务合同；未核得固定合同额，无竞赛奖金。",
+        "en": "Consulting contract; fixed value unverified, no competition prize."
+      },
+      "notes": {
+        "zh": "已读政府RFP第三方托管副本，列12月18日14:00但未注明时区，日期字段仅保留日。PennBid原门户不可访问，现行补遗及文件获取待核。供应商注册免费，不代表全部投标费用为零。",
+        "en": "Government-issued RFP read on third-party host:18 December14:00, timezone unstated, so date-only retained. PennBid portal inaccessible; amendments and document access unconfirmed. Free vendor registration does not establish zero bidding fees."
+      },
+      "submissionDeadline": "2026-12-18",
+      "sources": [
+        {
+          "name": "政府RFP托管副本 / Hosted RFP",
+          "url": "https://bqohpheioaljycjpwbjd.supabase.co/storage/v1/object/public/documents/documents/unique/29de2bb7cee6895d5ee5649cb3b52adc475677413de9a3249de5a5532ba3bd48?download=RFP+2026-86+Fountain+Park+Design.pdf",
+          "kind": "media",
+          "group": "media"
+        },
+        {
+          "name": "PennBid原门户（未读）",
+          "url": "https://pennbid.bonfirehub.com/opportunities/263930",
+          "kind": "official",
+          "group": "government"
+        },
+        {
+          "name": "Bidscope线索",
+          "url": "https://bidscopeai.com/opportunities/a71e3784-40af-4313-94af-03369b246040",
+          "kind": "media",
+          "group": "media"
+        }
+      ]
+    },
+    {
+      "category": "project",
+      "opportunityType": "tender",
+      "region": "international",
+      "eligibilityTags": [
+        "qualified"
+      ],
+      "registrationOpens": null,
+      "registrationDeadline": null,
+      "timezone": null,
+      "fee": "unknown",
+      "feeText": {
+        "zh": "费用未核实，不视为免费。",
+        "en": "Fees unverified; not assumed free."
+      },
+      "verification": "partial",
+      "entryStatus": "unknown",
+      "reviewMethod": "full-text",
+      "firstSeen": "2026-12-05T00:18:29Z",
+      "updatedAt": "2026-12-05T00:18:29Z",
+      "lastChecked": "2026-12-05T00:18:29Z",
+      "id": "bicester-town-centre-masterplan-2026",
+      "title": {
+        "zh": "Bicester城镇中心更新总体规划采购",
+        "en": "Bicester Town Centre Masterplan"
+      },
+      "originalTitle": "Bicester Town Centre Masterplan26PROC12530",
+      "location": {
+        "zh": "英国 · Bicester",
+        "en": "Bicester, UK"
+      },
+      "summary": {
+        "zh": "制定城镇中心更新与场所营造总体规划，服务期最长8个月。",
+        "en": "Town-centre regeneration and place-making masterplan; services up to eight months."
+      },
+      "eligibility": {
+        "zh": "12月2日更正取消仅限Oxfordshire要求，面向全英国供应商；专业、保险及财务要求须核文件。",
+        "en": "2 December amendment removes Oxfordshire-only restriction and invites suppliers across the UK. Professional, insurance and financial requirements need the pack."
+      },
+      "prize": {
+        "zh": "预估合同额£125,000（未税），非奖金或保证支付额。",
+        "en": "Estimated contract GBP125,000 excl.VAT; not a prize or guaranteed payment."
+      },
+      "notes": {
+        "zh": "政府正文截止12月22日14:00，摘要却为12月23日；保留冲突，采用正文较早日期。未明确时区，保留日期型。EU Supply文件门户未读，新参与及文件获取状态未知。",
+        "en": "Government body gives22 December14:00, summary23 December. Conflict retained; earlier body date used. Timezone unstated, date-only stored. EU Supply portal unread; new-entry/document access unknown."
+      },
+      "submissionDeadline": "2026-12-22",
+      "sources": [
+        {
+          "name": "Sell2Wales政府公告",
+          "url": "https://www.sell2wales.gov.wales/search/show/search_view.aspx?ID=DEC683830&catID=",
+          "kind": "official",
+          "group": "government"
+        },
+        {
+          "name": "EU Supply文件入口（未读）",
+          "url": "https://uk.eu-supply.com/app/rfq/rwlentrance_s.asp?PID=111198&TID100116185&B=",
+          "kind": "official",
+          "group": "government"
+        }
+      ]
+    },
+    {
+      "category": "project",
+      "opportunityType": "tender",
+      "region": "domestic",
+      "eligibilityTags": [
+        "qualified"
+      ],
+      "registrationOpens": null,
+      "registrationDeadline": null,
+      "timezone": null,
+      "fee": "unknown",
+      "feeText": {
+        "zh": "费用未核实，不视为免费。",
+        "en": "Fees unverified; not assumed free."
+      },
+      "verification": "secondary",
+      "entryStatus": "unknown",
+      "reviewMethod": "full-text",
+      "firstSeen": "2026-12-05T00:18:29Z",
+      "updatedAt": "2026-12-05T00:18:29Z",
+      "lastChecked": "2026-12-05T00:18:29Z",
+      "id": "zhuji-zhaojia-landscape-design-2027",
+      "title": {
+        "zh": "诸暨赵家镇2027年度市政景观与公路设计咨询采购",
+        "en": "Zhuji Zhaojia2027 Landscape and Highway Design Services"
+      },
+      "originalTitle": "赵家镇2027年度市政景观及公路设计咨询服务采购",
+      "location": {
+        "zh": "中国 · 浙江诸暨",
+        "en": "Zhuji, Zhejiang, China"
+      },
+      "summary": {
+        "zh": "年度市政景观及公路设计咨询，西北6村与东南7村两个地域标段合并收录。",
+        "en": "Annual municipal landscape and highway design consultancy; two geographic lots covering six northwest and seven southeast villages combined."
+      },
+      "eligibility": {
+        "zh": "同时具风景园林工程专项乙级及以上、公路行业公路专业丙级及以上资质；不接受联合体，另有政府采购及信用要求。",
+        "en": "Both landscape engineering GradeB or above and highway design GradeC or above required; no consortium. Government procurement and credit requirements also apply."
+      },
+      "prize": {
+        "zh": "两个标段各上限12.5万元，合计25万元服务合同上限，非奖金。",
+        "en": "Two lots capped at CNY125,000 each, CNY250,000 combined service-contract cap; not a prize."
+      },
+      "notes": {
+        "zh": "仅已读转载可见正文，原始附件未取得。常规领文件12月2–9日，但允许逾期获取且无需提前报名，不把12月9日设为硬截止。12月14日09:30送达，时区未明确，日期型保留；实际获取状态待核。无保证金不代表无费用。",
+        "en": "Visible mirror body only; original attachments not obtained. Normal document window2–9 December permits late access and no advance registration, so9 December is not a hard deadline. Responses due14 December09:30, timezone unstated, date-only retained. Actual access unconfirmed; no security deposit does not establish no fees."
+      },
+      "submissionDeadline": "2026-12-14",
+      "sources": [
+        {
+          "name": "乙方宝转载正文 / YFB mirror",
+          "url": "https://www.yfbzb.com/inviteBid/detail/20261202_653210331.html",
+          "kind": "media",
+          "group": "media"
         }
       ]
     }
