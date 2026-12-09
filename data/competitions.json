@@ -6,11 +6,15 @@
     "status": "enabled",
     "taskId": "Automation_181c60c7f7bc81918524186435f17f0a",
     "nextRunAt": "2026-12-09T08:00:00+08:00",
-    "lastRunStatus": "partial",
-    "lastAttemptAt": "2026-12-07T00:25:53Z",
+    "lastRunStatus": "failed",
+    "lastAttemptAt": "2026-12-09T00:27:03Z",
     "researchTarget": {
       "zh": "至少30条未过当前提交截止的相关机会；不得为数量编造或保留过期条目。",
       "en": "Target at least 30 relevant non-expired opportunities; never invent or retain expired entries to meet the number."
+    },
+    "lastError": {
+      "zh": "2026年12月9日本轮未完成研究：当前无可用互联网检索/浏览工具，云端执行环境启动失败（executor configuration capabilities查询失败）。未新增或核查赛事；保留上次成功快照、runSummary、来源及条目时间，不制造新鲜假象。",
+      "en": "9 December2026 research failed: no internet search/browser tool available, and cloud executor startup failed while querying configuration capabilities. No opportunity additions or rechecks. Prior successful snapshot, runSummary, source and item timestamps retained."
     }
   },
   "runSummary": {
