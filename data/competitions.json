@@ -6,11 +6,15 @@
     "status": "enabled",
     "taskId": "Automation_181c60c7f7bc81918524186435f17f0a",
     "nextRunAt": "2026-12-13T08:00:00+08:00",
-    "lastRunStatus": "partial",
-    "lastAttemptAt": "2026-12-11T00:55:33Z",
+    "lastRunStatus": "failed",
+    "lastAttemptAt": "2026-12-13T00:34:43Z",
     "researchTarget": {
       "zh": "至少30条未过当前提交截止的相关机会；不得为数量编造或保留过期条目。",
       "en": "Target at least 30 relevant non-expired opportunities; never invent or retain expired entries to meet the number."
+    },
+    "lastError": {
+      "zh": "2026年12月13日研究未完成：没有可用的独立互联网检索/浏览工具，云端执行环境启动失败（无法查询executor configuration capabilities）。本轮新增0条、核查0条；保留12月11日成功快照、研究摘要与所有来源/条目时间，未前移数据updatedAt。",
+      "en": "13 December2026 research failed: no independent internet search/browser tool available; cloud executor startup failed querying configuration capabilities. Zero additions/rechecks.11 December successful snapshot, runSummary and all source/item timestamps retained; data updatedAt not advanced."
     }
   },
   "runSummary": {
