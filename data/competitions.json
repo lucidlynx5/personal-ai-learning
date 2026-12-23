@@ -1,25 +1,21 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T01:00:54Z",
+  "updatedAt": "2026-12-23T00:12:08Z",
   "updateIntervalDays": 2,
   "automation": {
     "status": "enabled",
     "taskId": "Automation_181c60c7f7bc81918524186435f17f0a",
-    "nextRunAt": "2026-12-21T01:00:54Z",
-    "lastRunStatus": "failed",
-    "lastAttemptAt": "2026-12-21T00:14:40Z",
+    "nextRunAt": "2026-12-25T00:12:08Z",
+    "lastRunStatus": "partial",
+    "lastAttemptAt": "2026-12-23T00:12:08Z",
     "researchTarget": {
       "zh": "至少30条未过当前提交截止的相关机会；不得为数量编造或保留过期条目。",
       "en": "Target at least 30 relevant non-expired opportunities; never invent or retain expired entries to meet the number."
-    },
-    "lastError": {
-      "zh": "2026年12月21日研究失败：云端执行环境不可用（配置能力查询失败），且本轮没有独立互联网检索/浏览工具。新增0条、复核0条；未完成30条覆盖目标。保留12月19日成功数据、runSummary、所有来源及条目时间，不前移updatedAt。",
-      "en": "21 December2026 research failed: cloud executor unavailable (configuration-capabilities query failed), with no independent internet search/browser tool available this run. Zero additions/rechecks;30-entry coverage target not completed.19 December successful data, runSummary and all source/item timestamps retained; updatedAt not advanced."
     }
   },
   "runSummary": {
-    "zh": "2026年12月19日：新增2条（意大利公共湖岸、西班牙Concéntrico公共空间征集）；实际复核25条既有未截止记录，含新增共27条，距30条本轮覆盖目标缺3条。3条事实/核验说明变更：Angoulême原平台截止更新至1月15日、升partial；Volksgarten原项目概览恢复可读；东莞另一完整转载恢复可读但保留secondary。无变化仅更新lastChecked，未读条目及全部归档保留。四组来源覆盖尝试含大陆、港澳台、欧洲、北美、日本/新加坡及澳新。媒体发现新机会后回主办方；首尔已过期、思辨城市截止未知、Nenagh设计范围未确认、泛住宅/灯具、施工养护均未充数。中英文4组公开搜索为空，部分门户关键词参数未生效，仅默认首屏已读；CCGP访问限制，香港/WLA/有方/ASLA等403，Landezine/LI空响应，BOAMP/SAM/Dropbox动态壳受限。新竞赛完整规则与部分时区未明，明确partial/unknown，不虚报官方完整核验或全部目录接入。 累计37条未截止：开放18、待开报2、报名结束可交稿5、参与未知12；并非37条均本轮复核。JSON、日期边界/筛选、app语法及空白检查通过，id与firstSeen稳定保留。",
-    "en": "19 December2026:2 additions, Italy Public Lakefront and Spain Concéntrico public-space calls;25 existing unexpired entries actually rechecked,27 including additions,3 short of this run’s30-coverage target.3 factual/verification-note changes: Angoulême primary deadline15 January, upgraded partial; Volksgarten primary overview now readable; Dongguan full second mirror now readable, remains secondary. Unchanged reads update lastChecked only; unread entries/all archives retained. Four-group attempts span mainland China, Hong Kong/Macao/Taiwan, Europe, North America, Japan/Singapore and Australia/NZ. New media leads checked at organizers. Expired Seoul, unknown-deadline Speculative City, unconfirmed-scope Nenagh, generic housing/lamps and construction/maintenance excluded. Four bilingual public searches empty; some portal keyword parameters ineffective, default first page only read. CCGP restricted; Hong Kong/WLA/Archiposition/ASLA403; Landezine/LI empty; BOAMP/SAM/Dropbox dynamic shells. New full briefs and some timezones unknown: explicit partial/unknown, no complete official-verification or exhaustive-directory claim. Cumulative37 unexpired:18 open,2 upcoming,5 registration-closed with submission pending,12 entry unknown; not all37 rechecked this run. JSON, date/filter, app syntax and whitespace checks passed; stable ids/firstSeen retained."
+    "zh": "2026年12月23日：新增2条（12月21日开放IFLA GLA景观奖、12月22日开放Livorno住宅/公共公园整体设计），1条事实变化（Angoulême原平台再延至1月29日17:00，时区未标保留日期型）。实际复核26条既有未截止记录，含新增28条，距30条本轮覆盖目标缺2条。无变化仅更新lastChecked，未读条目、id/firstSeen及全部归档保留。研究尝试含大陆、港澳台、欧洲、北美、日本/新加坡及澳新四组来源；香港403、澳门无相关设计新增。奖项与人物提名分开，IFLA指南费用/出席义务核对；新住宅公园项目明确含建筑任务，非独立景观委托。中英文4组公开搜索仅空/无关结果；eTenders和英国参数未有效筛选，仅默认最新首屏已读。CCGP访问限制、Landezine/LI空响应、WLA/有方/ASLA/AILA/LAF/BSA403、BOAMP/SAM及报名平台动态壳，不绕过。舞台美术、论文、泛住宅灯具及施工维护不充数。 莲花山本轮只复核独立媒体全文，官方图像未实际阅览；不声称重读官方规则。累计34条未截止：开放18、待开报2、报名结束可交稿3、参与未知11，并非全部本轮复核。JSON、日期/筛选、app语法和空白检查通过。",
+    "en": "23 December2026:2 additions (IFLA GLA landscape awards opened21 December; Livorno integrated housing/public-park design opened22 December),1 factual change (Angoulême primary deadline extended again to29 January17:00, date-only with unstated timezone).26 existing unexpired entries actually rechecked,28 with additions,2 short of this run’s30-coverage target. Unchanged reads update lastChecked only; unread entries, ids/firstSeen and archives retained. Four-group attempts span mainland China, Hong Kong/Macao/Taiwan, Europe, North America, Japan/Singapore and Australia/NZ; Hong Kong403, no relevant Macao design addition. Awards/person nominations separate; IFLA fees/attendance obligations checked. Housing/park entry explicitly includes architecture, not standalone landscape commission. Four bilingual searches empty/unrelated; eTenders/UK query parameters ineffective, default newest first page only read. CCGP restriction, Landezine/LI empty, WLA/Archiposition/ASLA/AILA/LAF/BSA403, BOAMP/SAM/entry-platform dynamic shells; no bypass. Stage scenography, papers, unrelated housing/lamps and construction/maintenance excluded. Lotus Hill checked via independent full mirror only; official image not actually viewed, no reread-official-rules claim. Cumulative34 unexpired:18 open,2 upcoming,3 registration-closed with submission pending,11 entry unknown; not all rechecked this run. JSON, date/filter, app syntax and whitespace checks passed."
   },
   "sources": [
     {
@@ -27,11 +23,11 @@
       "url": "https://landezine.com/",
       "kind": "media",
       "status": "blocked",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "group": "media",
       "notes": {
-        "zh": "本轮受阻：空响应/动态模板，未取得公告。",
-        "en": "Blocked this run: empty response/dynamic template; no notices obtained."
+        "zh": "本轮受阻：空响应/动态模板，未取得公告正文。",
+        "en": "Blocked this run: empty response/dynamic template, no notice body."
       }
     },
     {
@@ -39,7 +35,7 @@
       "url": "https://worldlandscapearchitect.com/",
       "kind": "media",
       "status": "blocked",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "group": "media",
       "notes": {
         "zh": "本轮受阻：HTTP Error 403: Forbidden",
@@ -51,11 +47,11 @@
       "url": "https://www.archdaily.com/architecture-competitions",
       "kind": "media",
       "status": "checked",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "group": "media",
       "notes": {
-        "zh": "实读ArchDaily竞赛索引、Concéntrico、思辨城市和首尔花园线索；前者回官网核实；思辨城市无截止且主办方403未收录，首尔已过期不补数。",
-        "en": "ArchDaily index, Concéntrico, Speculative City and Seoul garden leads read; Concéntrico checked at organizer. Speculative City lacks deadline and organizer403, not added; Seoul expired, not filler."
+        "zh": "实读新竞赛目录；新条目为舞台美术、论文、住宅等，不作为景观补数；Concéntrico既有公共空间条目官网另读。",
+        "en": "New competition index read; stage scenography, papers/housing not landscape filler; existing Concéntrico public-space call separately checked at organizer."
       }
     },
     {
@@ -63,7 +59,7 @@
       "url": "https://www.archiposition.com/",
       "kind": "media",
       "status": "blocked",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "group": "media",
       "notes": {
         "zh": "本轮受阻：HTTP Error 403: Forbidden",
@@ -99,11 +95,11 @@
       "url": "https://nm-spswcp.hk/en/design-competition/",
       "kind": "official",
       "status": "blocked",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "group": "organizer",
       "notes": {
-        "zh": "本轮香港竞赛官网403，未绕过；保留归档事实与原条目核查时间。",
-        "en": "Hong Kong call403 this run; no bypass, archived item facts/check time retained."
+        "zh": "香港竞赛原页403，未绕过。",
+        "en": "Hong Kong call403, no bypass."
       }
     },
     {
@@ -111,11 +107,11 @@
       "url": "https://www.apld.org/landscape-design-awards-program",
       "kind": "association",
       "status": "checked",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "group": "association",
       "notes": {
-        "zh": "已读APLD奖项概览，1月15日截止未变，完整奖项规则未重读。",
-        "en": "APLD overview read,15 January unchanged; full packet not reread."
+        "zh": "APLD奖项页面已读，1月15日未变；附件未重读。",
+        "en": "APLD award page read;15 January unchanged, packet not reread."
       }
     },
     {
@@ -123,11 +119,11 @@
       "url": "https://www.icaaf.ca/competition",
       "kind": "official",
       "status": "checked",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "group": "organizer",
       "notes": {
-        "zh": "已读ICAAF官网：报名已关闭；既有交稿日期仍待附件确认。",
-        "en": "ICAAF website read: registration closed; existing submission date still awaits brief confirmation."
+        "zh": "ICAAF原页已读，明确报名关闭；既有交稿日期仍待附件核实。",
+        "en": "ICAAF page read, registration explicitly closed; existing submission date still awaits brief."
       }
     },
     {
@@ -135,11 +131,11 @@
       "url": "https://www.carre-des-jardiniers.com/",
       "kind": "official",
       "status": "blocked",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "group": "organizer",
       "notes": {
-        "zh": "竞赛原页403，未复核新事实。",
-        "en": "Competition page403, no new facts checked."
+        "zh": "本轮Carre原公告403，未核实新事实。",
+        "en": "Carre primary call403 this run, no new facts verified."
       }
     },
     {
@@ -147,11 +143,11 @@
       "url": "https://www.ncasla.org/professional-and-student-awards",
       "kind": "association",
       "status": "checked",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "group": "association",
       "notes": {
-        "zh": "已读NCASLA奖项正文，1月8日17:00EST及北卡资格未变。",
-        "en": "NCASLA award body read:8 January17:00 EST and North Carolina eligibility unchanged."
+        "zh": "NCASLA奖项正文已读，1月8日17:00EST与北卡资格未变。",
+        "en": "NCASLA award body read,8 January17:00EST and North Carolina eligibility unchanged."
       }
     },
     {
@@ -171,11 +167,11 @@
       "url": "https://www.chsla.org.cn/",
       "kind": "association",
       "status": "checked",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "group": "association",
       "notes": {
-        "zh": "仅阅读本轮公开首页/目录，不代表全量检索或已读所有公告附件。",
-        "en": "Public homepage/directory read this run; not exhaustive search or all-notice/attachment verification."
+        "zh": "本轮只读公开首页/目录，不等于全量检索或核实所有附件。",
+        "en": "Public homepage/directory read only, not exhaustive search or all-attachment verification."
       }
     },
     {
@@ -195,11 +191,11 @@
       "url": "https://www.gooood.cn/",
       "kind": "media",
       "status": "checked",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "group": "media",
       "notes": {
-        "zh": "仅阅读本轮公开首页/目录，不代表全量检索或已读所有公告附件。",
-        "en": "Public homepage/directory read this run; not exhaustive search or all-notice/attachment verification."
+        "zh": "本轮只读公开首页/目录，不等于全量检索或核实所有附件。",
+        "en": "Public homepage/directory read only, not exhaustive search or all-attachment verification."
       }
     },
     {
@@ -220,10 +216,10 @@
       "kind": "media",
       "group": "media",
       "status": "checked",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "notes": {
-        "zh": "仅阅读本轮公开首页/目录，不代表全量检索或已读所有公告附件。",
-        "en": "Public homepage/directory read this run; not exhaustive search or all-notice/attachment verification."
+        "zh": "本轮只读公开首页/目录，不等于全量检索或核实所有附件。",
+        "en": "Public homepage/directory read only, not exhaustive search or all-attachment verification."
       }
     },
     {
@@ -232,7 +228,7 @@
       "kind": "association",
       "group": "association",
       "status": "blocked",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "notes": {
         "zh": "本轮受阻：HTTP Error 403: Forbidden",
         "en": "Blocked this run: HTTP Error 403: Forbidden"
@@ -244,10 +240,10 @@
       "kind": "association",
       "group": "association",
       "status": "checked",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "notes": {
-        "zh": "仅阅读本轮公开首页/目录，不代表全量检索或已读所有公告附件。",
-        "en": "Public homepage/directory read this run; not exhaustive search or all-notice/attachment verification."
+        "zh": "发现12月21日开放的2027GLA奖；官网、原指南关键章节和FAQ已读；平台动态壳未确认新建报名。Jellicoe人物提名另读，未混为方案赛。",
+        "en": "Discovered2027GLA opened21 December; organizer, primary guide key sections and FAQ read; platform shell leaves new-entry creation unconfirmed. Jellicoe person nomination separately read, not an ideas contest."
       }
     },
     {
@@ -256,10 +252,10 @@
       "kind": "association",
       "group": "association",
       "status": "checked",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "notes": {
-        "zh": "BDLA首页与奖项网站实读；1月25日截止未变，旧规则中的开报冲突保留。",
-        "en": "BDLA homepage/award site read;25 January unchanged, previous opening-date conflict retained."
+        "zh": "协会与景观建筑奖网站已读，1月25日截止未变。",
+        "en": "Association and landscape-prize site read;25 January unchanged."
       }
     },
     {
@@ -292,7 +288,7 @@
       "kind": "association",
       "group": "association",
       "status": "blocked",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "notes": {
         "zh": "本轮受阻：HTTP Error 403: Forbidden",
         "en": "Blocked this run: HTTP Error 403: Forbidden"
@@ -304,10 +300,10 @@
       "kind": "association",
       "group": "association",
       "status": "checked",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "notes": {
-        "zh": "仅阅读本轮公开首页/目录，不代表全量检索或已读所有公告附件。",
-        "en": "Public homepage/directory read this run; not exhaustive search or all-notice/attachment verification."
+        "zh": "本轮只读公开首页/目录，不等于全量检索或核实所有附件。",
+        "en": "Public homepage/directory read only, not exhaustive search or all-attachment verification."
       }
     },
     {
@@ -328,10 +324,10 @@
       "kind": "association",
       "group": "association",
       "status": "blocked",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "notes": {
-        "zh": "本轮受阻：空响应/动态模板，未取得公告。",
-        "en": "Blocked this run: empty response/dynamic template; no notices obtained."
+        "zh": "本轮受阻：空响应/动态模板，未取得公告正文。",
+        "en": "Blocked this run: empty response/dynamic template, no notice body."
       }
     },
     {
@@ -340,10 +336,10 @@
       "kind": "official",
       "group": "government",
       "status": "blocked",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "notes": {
-        "zh": "首页403；检索页返回访问限制，未取得采购公告。",
-        "en": "Homepage403; search access restricted, procurement notices unavailable."
+        "zh": "首页403，检索页访问限制，未取得新公告。",
+        "en": "Homepage403, search access restricted, no new notices."
       }
     },
     {
@@ -352,7 +348,7 @@
       "kind": "official",
       "group": "government",
       "status": "blocked",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "notes": {
         "zh": "本轮受阻：HTTP Error 503: Service Unavailable",
         "en": "Blocked this run: HTTP Error 503: Service Unavailable"
@@ -411,11 +407,11 @@
       "url": "https://ted.europa.eu/",
       "kind": "official",
       "group": "government",
-      "status": "checked",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "status": "blocked",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "notes": {
-        "zh": "仅阅读本轮公开首页/目录，不代表全量检索或已读所有公告附件。",
-        "en": "Public homepage/directory read this run; not exhaustive search or all-notice/attachment verification."
+        "zh": "本轮受阻：空响应/动态模板，未取得公告正文。",
+        "en": "Blocked this run: empty response/dynamic template, no notice body."
       }
     },
     {
@@ -424,10 +420,10 @@
       "kind": "official",
       "group": "government",
       "status": "checked",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "notes": {
-        "zh": "已读4个既有政府工作区及Knockreer原PDF；从最新目录发现Nenagh9730568、读概览/文件目录，但设计范围不足以确认景观相关性，未收录。关键词请求返回默认23,009条，仅首10条已读，未称定向全量检索。",
-        "en": "Four existing workspaces and Knockreer primary PDF read. Latest directory revealed Nenagh9730568, overview/file list read; landscape relevance unconfirmed, not added. Keyword request returned default23,009 results; first10 only read, no targeted/exhaustive claim."
+        "zh": "实读既有4工作区、Knockreer原工作区；最新目录首10条无相关设计新增。landscape参数未有效筛选，显示23,055条默认结果，未全量检索。",
+        "en": "Four existing workspaces and Knockreer primary workspace read; newest first10 yielded no relevant design addition. Landscape parameter ineffective,23,055 default results; not exhaustive."
       }
     },
     {
@@ -436,10 +432,10 @@
       "kind": "official",
       "group": "government",
       "status": "checked",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "notes": {
-        "zh": "已读默认最新结果；landscape参数未形成可靠定向检索，未收录无关维修、采购和结果公示。",
-        "en": "Default recent results read; landscape query did not reliably filter, unrelated repairs/purchases/awards not added."
+        "zh": "仅默认最新结果可读，关键词参数未形成可靠景观筛选；无关施工、服务、结果未收录。",
+        "en": "Default recent results only; keyword did not reliably filter landscape calls; unrelated works/services/results excluded."
       }
     },
     {
@@ -448,7 +444,7 @@
       "kind": "official",
       "group": "government",
       "status": "blocked",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "notes": {
         "zh": "本轮受阻：HTTP Error 403: Forbidden",
         "en": "Blocked this run: HTTP Error 403: Forbidden"
@@ -460,10 +456,10 @@
       "kind": "official",
       "group": "government",
       "status": "blocked",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "notes": {
-        "zh": "本轮受阻：空响应/动态模板，未取得公告。",
-        "en": "Blocked this run: empty response/dynamic template; no notices obtained."
+        "zh": "本轮受阻：空响应/动态模板，未取得公告正文。",
+        "en": "Blocked this run: empty response/dynamic template, no notice body."
       }
     },
     {
@@ -472,10 +468,10 @@
       "kind": "official",
       "group": "government",
       "status": "checked",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "notes": {
-        "zh": "仅阅读本轮公开首页/目录，不代表全量检索或已读所有公告附件。",
-        "en": "Public homepage/directory read this run; not exhaustive search or all-notice/attachment verification."
+        "zh": "本轮只读公开首页/目录，不等于全量检索或核实所有附件。",
+        "en": "Public homepage/directory read only, not exhaustive search or all-attachment verification."
       }
     },
     {
@@ -484,10 +480,10 @@
       "kind": "official",
       "group": "government",
       "status": "checked",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "notes": {
-        "zh": "已读landscape关键词首屏；开放施工与过期养护排除，不声称遍历所有结果。",
-        "en": "Landscape keyword first page read; construction and expired maintenance excluded, not all results reviewed."
+        "zh": "landscape关键词首屏已读，施工与过期维护排除；非全量检索。",
+        "en": "Landscape keyword first page read; construction/expired maintenance excluded, not exhaustive."
       }
     },
     {
@@ -496,10 +492,10 @@
       "kind": "official",
       "group": "government",
       "status": "blocked",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "notes": {
-        "zh": "首页可读，关键词检索仅动态搜索壳，未核实具体采购。",
-        "en": "Homepage readable, keyword request only dynamic search shell; no individual procurement verified."
+        "zh": "首页可读，检索仅动态壳，未取得具体机会。",
+        "en": "Homepage readable, search dynamic shell only, no individual opportunity obtained."
       }
     },
     {
@@ -508,10 +504,10 @@
       "kind": "official",
       "group": "government",
       "status": "checked",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "notes": {
-        "zh": "首页及机会目录可读；旧项目链接仅返回通用列表，没有Tengah项目原文，不刷新其条目时间。",
-        "en": "Homepage/opportunity list readable; old project URL returned generic list, not Tengah body; its check time retained."
+        "zh": "首页、通用列表及Tengah直链均未返回该项目公告，保留其旧事实与条目时间。",
+        "en": "Homepage/generic listing/Tengah direct link did not return project notice; its prior facts/check time retained."
       }
     },
     {
@@ -520,10 +516,10 @@
       "kind": "official",
       "group": "organizer",
       "status": "checked",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "notes": {
-        "zh": "4项景观概念竞赛正文的截止与费率表已读，无事实变更。",
-        "en": "Four landscape-concept calls’ deadline/fee sections read; no factual changes."
+        "zh": "4项景观概念赛日期与费率正文已读，未变。",
+        "en": "Four landscape-concept calls’ dates/fees read, unchanged."
       }
     },
     {
@@ -544,10 +540,10 @@
       "kind": "official",
       "group": "organizer",
       "status": "blocked",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "notes": {
-        "zh": "原页202空响应，未复核新事实。",
-        "en": "Primary page202 empty, no new facts checked."
+        "zh": "原页202空响应，本轮未核对。",
+        "en": "Primary page202 empty, not checked this run."
       }
     },
     {
@@ -591,11 +587,11 @@
       "url": "https://www.lafoundation.org/",
       "kind": "association",
       "group": "association",
-      "status": "planned",
-      "lastChecked": "2026-12-01T00:24:54Z",
+      "status": "blocked",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "notes": {
-        "zh": "本轮未单独复查。此前记录：已读Deb Mitchell原日程：12月1日初步提案，不是3月完整提案截止；未见延期。",
-        "en": "Not individually rechecked this run. Prior record: DebMitchell primary schedule read:pre-proposals1December,distinct fromMarchfull-proposals cutoff,no extension found."
+        "zh": "LAF首页403，未取得新的奖助线索。",
+        "en": "LAF homepage403, no new grant/scholarship lead obtained."
       }
     },
     {
@@ -652,10 +648,10 @@
       "kind": "official",
       "group": "government",
       "status": "checked",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "notes": {
-        "zh": "澳门最新目录已读；桥梁监督、泵房维护、一般施工及装修排除，无相关设计新增。",
-        "en": "Latest Macao directory read; bridge supervision, pump maintenance, construction/interior works excluded, no relevant addition."
+        "zh": "澳门最新目录已读，施工、维护、监督及装修排除。",
+        "en": "Macao latest directory read; construction, maintenance, supervision and interiors excluded."
       }
     },
     {
@@ -664,10 +660,10 @@
       "kind": "association",
       "group": "association",
       "status": "checked",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "notes": {
-        "zh": "台湾景观学会首页及消息目录已读，课程、论坛征稿和获奖结果未充数。",
-        "en": "Taiwan landscape homepage/news read; courses, conference papers and results not filler."
+        "zh": "台湾消息目录已读，课程/论坛/结果未充数。",
+        "en": "Taiwan news read; courses/papers/results not filler."
       }
     },
     {
@@ -700,10 +696,10 @@
       "kind": "media",
       "group": "media",
       "status": "checked",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "notes": {
-        "zh": "实读无锡城市更新完整转载，报名/交稿3月7日24:00未变。",
-        "en": "Wuxi regeneration full repost read;7 March24:00 registration/submission unchanged."
+        "zh": "无锡完整转载已读，3月7日24:00及青年资格未变。",
+        "en": "Wuxi full repost read;7 March24:00 and young eligibility unchanged."
       }
     },
     {
@@ -736,10 +732,10 @@
       "kind": "official",
       "group": "organizer",
       "status": "checked",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "notes": {
-        "zh": "实读American Rivers公告及原RFQ截止/资格章节，1月15日23:59PST未变。",
-        "en": "American Rivers call and primary RFQ deadline/eligibility reread;15 January23:59 PST unchanged."
+        "zh": "原RFQ资格与截止章节重读，1月15日23:59PST未变。",
+        "en": "Primary RFQ eligibility/deadline sections reread;15 January23:59PST unchanged."
       }
     },
     {
@@ -856,10 +852,10 @@
       "kind": "official",
       "group": "organizer",
       "status": "checked",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "notes": {
-        "zh": "官网403，但原CDN正式RFP可读，1月8日17:00ET及邮件提交规则已核对。",
-        "en": "Homepage403, but primary CDN RFP readable;8 January17:00 ET and email procedure checked."
+        "zh": "官网403，但原CDN正式RFP可读，1月8日17:00ET及资格章节复核。",
+        "en": "Homepage403, primary CDN RFP readable;8 January17:00ET/eligibility checked."
       }
     },
     {
@@ -868,10 +864,10 @@
       "kind": "official",
       "group": "organizer",
       "status": "blocked",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "notes": {
-        "zh": "原机会页403，替代链接未返回可读RFP；保留旧条目时间。",
-        "en": "Owner opportunities403, alternate returned no readable RFP; old item time retained."
+        "zh": "U District原机会页403，未复核Seattle记录正文，不刷新条目时间。",
+        "en": "U District opportunities403, Seattle body not verified or item time refreshed."
       }
     },
     {
@@ -940,10 +936,10 @@
       "kind": "official",
       "group": "government",
       "status": "checked",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "notes": {
-        "zh": "实读Volksgarten及Schlosshagen原项目概览，前者原页本轮恢复可读；完整采购包未读。",
-        "en": "Volksgarten and Schlosshagen primary overviews read; Volksgarten now readable, full procurement packs unread."
+        "zh": "Schlosshagen原工作区已读，1月5日10:00当地未变；提问截止12月18日已过。",
+        "en": "Schlosshagen primary workspace read;5 January10:00 local unchanged;18 December questions closed."
       }
     },
     {
@@ -1024,10 +1020,10 @@
       "kind": "official",
       "group": "government",
       "status": "checked",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "notes": {
-        "zh": "雄安政府原公告已读，报名12月7日已结束、1月21日交稿未变。",
-        "en": "Xiongan government call read;7 December registration closed,21 January submission unchanged."
+        "zh": "雄安政府原公告已读；报名已结束，1月21日交稿未变。",
+        "en": "Xiongan primary government call read; registration closed,21 January submission unchanged."
       }
     },
     {
@@ -1048,10 +1044,10 @@
       "kind": "media",
       "group": "media",
       "status": "checked",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "notes": {
-        "zh": "目录及东莞科普步道完整转载可读；公共湖岸详情触发频率限制，改从主办方公开目录发现并核对，未绕过限制。",
-        "en": "Directory and Dongguan trail full repost readable. Lakefront mirror rate-limited; independently found/verified through organizer public directory, no bypass."
+        "zh": "目录与莲花山完整转载已读；二维码报名表未取得，未升级或刷新未读官方图像核验结论。",
+        "en": "Directory/Lotus Hill full mirror read; QR registration form unavailable, no upgrade or claim of reread official image."
       }
     },
     {
@@ -1180,10 +1176,10 @@
       "kind": "official",
       "group": "organizer",
       "status": "checked",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "notes": {
-        "zh": "实读目录、新公共湖岸详情及Brugnera页面；泛住宅/灯具排除，湖岸完整任务书未取得。",
-        "en": "Directory, new Public Lakefront call and Brugnera page read; housing/lamps excluded, full lakefront brief not obtained."
+        "zh": "发现12月22日开报Mediterranean Layers近5公顷住宅/公共公园；正文及FAQ已读，完整任务书未得。湖岸与Brugnera旧条目另读；不收住宅/灯具填数。",
+        "en": "Discovered22 December Mediterranean Layers housing/public park on nearly5ha; body/FAQs read, full brief unavailable. Lakefront/Brugnera separately checked; unrelated housing/lamps not filler."
       }
     },
     {
@@ -1336,10 +1332,10 @@
       "kind": "association",
       "group": "association",
       "status": "checked",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "notes": {
-        "zh": "日本第53届官网及PDF资格、日期与版权关键章节已读，邮戳1月13日未变。",
-        "en": "Japanese53rd website and PDF eligibility/date/copyright key sections read;13 January postmark unchanged."
+        "zh": "日本53届原PDF日期与资格章节已读，1月4–13日邮戳规则未变。",
+        "en": "Japanese53rd primary PDF date/eligibility read,4–13 January postmark rule unchanged."
       }
     },
     {
@@ -1347,11 +1343,11 @@
       "url": "https://www.lhs123.cn/",
       "kind": "official",
       "group": "organizer",
-      "status": "planned",
-      "lastChecked": "2026-12-11T00:55:33Z",
+      "status": "blocked",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "notes": {
-        "zh": "本轮未读此目录；保留上次核查时间与既有条目事实。",
-        "en": "Directory not read this run; previous check time and existing item facts retained."
+        "zh": "官方正文为图片，本轮图像未实际阅览；另读独立媒体完整转载，保留原官方核验结论。",
+        "en": "Official notice image not actually viewed this run; independent full mirror read, prior official verification retained."
       }
     },
     {
@@ -1372,10 +1368,10 @@
       "kind": "official",
       "group": "government",
       "status": "checked",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "notes": {
-        "zh": "Demat-AMPA612194原平台恢复可读：1月15日17:00；目录可见，完整附件未取得。",
-        "en": "Demat-AMPA612194 primary platform now readable:15 January17:00; inventory visible, full attachments not obtained."
+        "zh": "原平台VA-26139显示1月29日17:00再延期；附件仍未读。",
+        "en": "Primary VA-26139 platform extends again to29 January17:00; attachments unread."
       }
     },
     {
@@ -1396,10 +1392,10 @@
       "kind": "association",
       "group": "association",
       "status": "blocked",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "notes": {
-        "zh": "河南农大转载503，Garden独立媒体转载另读，不当主办方核验。",
-        "en": "Henan university repost503; independent Garden media repost separately read, not organizer verification."
+        "zh": "河南农大503；Garden独立媒体转载已读，未当主办方全文核验。",
+        "en": "Henan university503; independent Garden repost read, not full issuer verification."
       }
     },
     {
@@ -1408,10 +1404,10 @@
       "kind": "official",
       "group": "organizer",
       "status": "checked",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "notes": {
-        "zh": "已读完整公开征集页；Dropbox仅动态壳，规则/申请表未读。",
-        "en": "Full public call body read; Dropbox dynamic shell only, rules/form unread."
+        "zh": "Concéntrico公开征集页已读，学校2月10日、校园3月10日未变；完整规则未重读。",
+        "en": "Concéntrico body read: school10 February/campus10 March unchanged; full rules not reread."
       }
     },
     {
@@ -1420,10 +1416,10 @@
       "kind": "association",
       "group": "association",
       "status": "blocked",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "notes": {
-        "zh": "ArchDaily发现思辨城市线索，但协会官网403；无明确截止，未新增记录。",
-        "en": "Speculative City discovered on ArchDaily; association website403, no clear deadline, no record added."
+        "zh": "BSA官网403，未核对新竞赛截止。",
+        "en": "BSA homepage403, new competition deadline not checked."
       }
     }
   ],
@@ -1667,7 +1663,7 @@
       "verification": "partial",
       "firstSeen": "2026-11-11T04:49:26Z",
       "updatedAt": "2026-12-03T00:48:49Z",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "opportunityType": "competition",
       "reviewMethod": "full-text"
     },
@@ -1846,7 +1842,7 @@
       "verification": "official",
       "firstSeen": "2026-11-11T04:49:26Z",
       "updatedAt": "2026-11-15T00:15:26Z",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "opportunityType": "award",
       "reviewMethod": "full-text"
     },
@@ -1914,7 +1910,7 @@
       "verification": "official",
       "firstSeen": "2026-11-11T04:49:26Z",
       "updatedAt": "2026-11-15T00:15:26Z",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "opportunityType": "award",
       "reviewMethod": "full-text"
     },
@@ -2210,7 +2206,7 @@
       "verification": "official",
       "firstSeen": "2026-11-11T22:34:06Z",
       "updatedAt": "2026-11-19T00:59:17Z",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "opportunityType": "award",
       "reviewMethod": "full-text"
     },
@@ -2322,7 +2318,7 @@
       "verification": "official",
       "firstSeen": "2026-11-11T22:34:06Z",
       "updatedAt": "2026-11-27T00:14:19Z",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "opportunityType": "nomination",
       "reviewMethod": "full-text"
     },
@@ -2378,7 +2374,7 @@
       "verification": "official",
       "firstSeen": "2026-11-11T22:34:06Z",
       "updatedAt": "2026-11-17T00:55:00Z",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "opportunityType": "competition",
       "reviewMethod": "full-text"
     },
@@ -2434,7 +2430,7 @@
       "verification": "official",
       "firstSeen": "2026-11-11T22:34:06Z",
       "updatedAt": "2026-11-21T00:38:29Z",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "opportunityType": "competition",
       "reviewMethod": "full-text"
     },
@@ -2490,7 +2486,7 @@
       "verification": "official",
       "firstSeen": "2026-11-11T22:34:06Z",
       "updatedAt": "2026-11-23T00:11:03Z",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "opportunityType": "competition",
       "reviewMethod": "full-text"
     },
@@ -2546,7 +2542,7 @@
       "verification": "official",
       "firstSeen": "2026-11-11T22:34:06Z",
       "updatedAt": "2026-12-05T00:18:29Z",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "opportunityType": "competition",
       "reviewMethod": "full-text"
     },
@@ -2608,7 +2604,7 @@
       "verification": "secondary",
       "firstSeen": "2026-11-11T22:34:06Z",
       "updatedAt": "2026-12-07T00:25:53Z",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "opportunityType": "competition",
       "reviewMethod": "full-text"
     },
@@ -3138,7 +3134,7 @@
       "verification": "partial",
       "firstSeen": "2026-11-11T22:34:06Z",
       "updatedAt": "2026-12-11T00:55:33Z",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "opportunityType": "tender",
       "reviewMethod": "full-text",
       "entryStatus": "unknown"
@@ -3985,7 +3981,7 @@
       },
       "firstSeen": "2026-11-15T00:15:26Z",
       "updatedAt": "2026-11-15T00:15:26Z",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "id": "wuxi-youth-city-renewal-2026",
       "category": "project",
       "region": "domestic",
@@ -4172,7 +4168,7 @@
       },
       "firstSeen": "2026-11-17T00:55:00Z",
       "updatedAt": "2026-12-07T00:25:53Z",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "id": "american-rivers-restoration-soq-2027",
       "category": "project",
       "region": "international",
@@ -4753,7 +4749,7 @@
       ],
       "firstSeen": "2026-11-19T00:59:17Z",
       "updatedAt": "2026-11-19T00:59:17Z",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "reviewMethod": "full-text",
       "verification": "official",
       "category": "project",
@@ -5456,7 +5452,7 @@
       ],
       "firstSeen": "2026-11-27T00:14:19Z",
       "updatedAt": "2026-11-27T00:14:19Z",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "reviewMethod": "full-text",
       "id": "xiongan-water-village-design-2026",
       "category": "project",
@@ -5908,7 +5904,7 @@
       ],
       "firstSeen": "2026-11-29T00:26:25Z",
       "updatedAt": "2026-12-17T00:21:14Z",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "reviewMethod": "full-text",
       "id": "maynooth-carton-avenue-park-2026",
       "category": "project",
@@ -6034,7 +6030,7 @@
       ],
       "firstSeen": "2026-12-01T00:24:54Z",
       "updatedAt": "2026-12-11T00:55:33Z",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "reviewMethod": "full-text",
       "id": "brugnera-futura-2027",
       "category": "concept",
@@ -6385,7 +6381,7 @@
       "reviewMethod": "full-text",
       "firstSeen": "2026-12-03T00:48:49Z",
       "updatedAt": "2026-12-03T00:48:49Z",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "sources": [
         {
           "name": "协会征集 / Association call",
@@ -6686,7 +6682,7 @@
       "reviewMethod": "full-text",
       "firstSeen": "2026-12-07T00:22:51Z",
       "updatedAt": "2026-12-07T00:25:53Z",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "id": "ballinasloe-fair-green-masterplan-2027",
       "title": {
         "zh": "Ballinasloe Fair Green公共绿地总体规划采购",
@@ -6743,7 +6739,7 @@
       ],
       "registrationOpens": null,
       "registrationDeadline": null,
-      "submissionDeadline": "2027-01-15",
+      "submissionDeadline": "2027-01-29",
       "timezone": null,
       "fee": "unknown",
       "feeText": {
@@ -6754,8 +6750,8 @@
       "entryStatus": "unknown",
       "reviewMethod": "full-text",
       "firstSeen": "2026-12-07T00:22:51Z",
-      "updatedAt": "2026-12-19T01:00:54Z",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "updatedAt": "2026-12-23T00:12:08Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "id": "angouleme-public-realm-landscape-framework-2027",
       "title": {
         "zh": "Angoulême公共空间与景观设计框架采购",
@@ -6779,8 +6775,8 @@
         "en": "Four-year aggregate order cap EUR2 million excl.VAT, up to three providers; not a guaranteed individual contract or prize."
       },
       "notes": {
-        "zh": "12月19日实读Demat-AMPA612194原平台，VA-26139截止为2027年1月15日17:00；优先于此前Klekoon正文1月4日及摘要1月7日。页面未明示时区，保持日期型。文件目录可见但完整采购包未读，费用、资格沿用转载并待原件核对，新报名/文件获取状态仍未知。工程金额阈值不是设计费。",
-        "en": "19 December: primary Demat-AMPA612194 consultation VA-26139 gives15 January2027 at17:00, superseding prior Klekoon4 January body/7 January excerpt. Timezone unstated, date-only retained. File inventory visible but full pack unread; fees/eligibility still rely on mirror pending original confirmation; new entry/access unknown. Construction thresholds are not design fees."
+        "zh": "12月23日实读Demat-AMPA612194原平台，VA-26139截止再延至1月29日17:00，优先于12月19日所见1月15日，以及此前转载1月4日/摘要1月7日。页面未明示时区，保持日期型。采购附件未读，费用及完整资格仍待原件核对，新报名/文件获取未知；工程金额阈值不是设计费。",
+        "en": "23 December: primary Demat-AMPA612194 VA-26139 extends deadline again to29 January17:00, superseding15 January seen19 December and earlier mirror4 January/body7 January/excerpt. Timezone unstated, date-only retained. Full pack unread; fees/full eligibility await original documents, new entry/access unknown. Construction thresholds are not design fees."
       },
       "sources": [
         {
@@ -6824,7 +6820,7 @@
       "reviewMethod": "full-text",
       "firstSeen": "2026-12-07T00:22:51Z",
       "updatedAt": "2026-12-11T00:55:33Z",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "id": "hueckeswagen-schlosshagen-landscape-design-2027",
       "title": {
         "zh": "Hückeswagen Schlosshagen绿地提升设计采购",
@@ -6894,7 +6890,7 @@
       "reviewMethod": "full-text",
       "firstSeen": "2026-12-07T00:22:51Z",
       "updatedAt": "2026-12-11T00:55:33Z",
-      "lastChecked": "2026-12-11T00:55:33Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "id": "lotus-hill-mini-garden-2027",
       "title": {
         "zh": "广州莲花山第四届园林小品创作展示邀请赛",
@@ -6963,7 +6959,7 @@
       "reviewMethod": "full-text",
       "firstSeen": "2026-12-07T00:22:51Z",
       "updatedAt": "2026-12-07T00:25:53Z",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "id": "jalc-landscape-design-53-2027",
       "title": {
         "zh": "日本第53届全国造园设计竞赛",
@@ -7066,7 +7062,7 @@
       "entryStatus": "unknown",
       "firstSeen": "2026-12-17T00:21:14Z",
       "updatedAt": "2026-12-17T00:21:14Z",
-      "lastChecked": "2026-12-19T01:00:54Z"
+      "lastChecked": "2026-12-23T00:12:08Z"
     },
     {
       "id": "olginate-public-lakefront-2027",
@@ -7123,7 +7119,7 @@
       "reviewMethod": "full-text",
       "firstSeen": "2026-12-19T01:00:54Z",
       "updatedAt": "2026-12-19T01:00:54Z",
-      "lastChecked": "2026-12-19T01:00:54Z"
+      "lastChecked": "2026-12-23T00:12:08Z"
     },
     {
       "id": "concentrico-public-spaces-2027-2028",
@@ -7186,8 +7182,136 @@
       "reviewMethod": "full-text",
       "firstSeen": "2026-12-19T01:00:54Z",
       "updatedAt": "2026-12-19T01:00:54Z",
-      "lastChecked": "2026-12-19T01:00:54Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
       "entryStatus": "unknown"
+    },
+    {
+      "registrationOpens": "2026-12-21",
+      "registrationDeadline": "2027-04-30T23:59:00+00:00",
+      "timezone": "UTC",
+      "verification": "official",
+      "reviewMethod": "full-text",
+      "firstSeen": "2026-12-23T00:12:08Z",
+      "updatedAt": "2026-12-23T00:12:08Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
+      "id": "ifla-gla-awards-2027",
+      "category": "award",
+      "opportunityType": "award",
+      "region": "international",
+      "title": {
+        "zh": "2027 IFLA全球景观建筑奖",
+        "en": "2027 IFLA Global Landscape Architecture Awards"
+      },
+      "originalTitle": "IFLA Global Landscape Architecture Awards — 2027 cycle",
+      "location": {
+        "zh": "全球 · 颁奖美国芝加哥",
+        "en": "Worldwide · ceremony in Chicago, USA"
+      },
+      "summary": {
+        "zh": "景观项目、规划、研究及政策作品奖，18类合并为一条；非方案竞赛，学生与职业作品分别评审。",
+        "en": "Awards for landscape projects, planning, research and policy;18 categories combined, with student/professional work assessed separately; not an ideas competition."
+      },
+      "eligibility": {
+        "zh": "全球景观机构、个人及景观主导的多专业团队；注册资格仅在当地法规要求时必须，IFLA会员非强制。作品须于2022年5月至2027年4月完成/发表/实施；学生需在读证明，青年专业类限最终学位后10年内从业者且不接受学生。",
+        "en": "Worldwide practices, individuals and landscape-led multidisciplinary teams; registration only where local law requires, IFLA membership optional. Work completed/published/implemented May2022–April2027. Students need enrolment proof; emerging-professional class requires within10 years of terminal degree and excludes students."
+      },
+      "eligibilityTags": [
+        "open",
+        "student",
+        "young"
+      ],
+      "submissionDeadline": "2027-04-30T23:59:00+00:00",
+      "fee": "paid",
+      "feeText": {
+        "zh": "按国家收入组与阶段每件40–550欧元；中国大陆早鸟/常规/晚期300/350/400，学生各阶段50。早鸟2月26日、常规3月31日23:59UTC止；每类别单独收费。",
+        "en": "EUR40–550 per entry by country income tier/stage; mainland China early/standard/late EUR300/350/400, students EUR50 throughout. Early26 February and standard31 March23:59UTC; each category charged separately."
+      },
+      "prize": {
+        "zh": "类别奖、证书及IFLA Hub展示；已读规则未列现金奖金，勿作现金奖承诺。",
+        "en": "Category honors, certificates and IFLA Hub visibility; no cash amount specified in read rules, no cash-prize promise."
+      },
+      "notes": {
+        "zh": "实读官网、43页原指南关键资格/日期/费用/条款及FAQ。规则明确12月21日开报，但报名平台仅动态页面，无法核实当前新建报名状态，保留unknown。最多投3类别须分别交费。入围/获奖者必须本人或指定代表赴芝加哥领奖，否则取消资格；门票、差旅住宿另付。4月23日前书面申请可退50%，具体以规则为准。",
+        "en": "Organizer page,43-page primary guide key eligibility/date/fee/terms and FAQ read. Rules open21 December, but entry platform only dynamic shell; current new-entry creation unverified, unknown retained. Max3 categories, separate fees. Finalists/winners must attend Chicago or nominate a representative; otherwise disqualified. Tickets/travel/accommodation extra. Written refund request by23 April can qualify for50%, subject to rules."
+      },
+      "entryStatus": "unknown",
+      "sources": [
+        {
+          "name": "IFLA奖项官网 / Organizer award page",
+          "url": "https://www.iflaworld.com/ifla-global-landscape-architecture-awards-gla",
+          "kind": "official",
+          "group": "association"
+        },
+        {
+          "name": "2027原始申报指南 / Primary submission guidelines",
+          "url": "https://www.iflaworld.com/s/20261221_IFLA_GLA_Submission_Guidelines.pdf",
+          "kind": "official",
+          "group": "association"
+        },
+        {
+          "name": "官方FAQ / Official FAQ",
+          "url": "https://www.iflaworld.com/s/IFLA_GLA_2027_FAQ.pdf",
+          "kind": "official",
+          "group": "association"
+        }
+      ]
+    },
+    {
+      "registrationOpens": "2026-12-22",
+      "registrationDeadline": "2027-02-26T15:00:00+01:00",
+      "timezone": "Europe/Rome",
+      "verification": "partial",
+      "reviewMethod": "full-text",
+      "firstSeen": "2026-12-23T00:12:08Z",
+      "updatedAt": "2026-12-23T00:12:08Z",
+      "lastChecked": "2026-12-23T00:12:08Z",
+      "id": "livorno-mediterranean-layers-2027",
+      "category": "project",
+      "opportunityType": "competition",
+      "region": "international",
+      "title": {
+        "zh": "Livorno“地中海层次”住宅与公共公园设计",
+        "en": "Livorno Mediterranean Layers — Housing and Public Park"
+      },
+      "originalTitle": "Mediterranean Layers",
+      "location": {
+        "zh": "意大利 · Livorno",
+        "en": "Livorno, Italy"
+      },
+      "summary": {
+        "zh": "近5公顷场地的住宅与公共公园一体化总体规划，组织林荫步道、社区菜园、私人花园及混合住宅；须同时回应建筑与景观任务。",
+        "en": "Integrated housing/public-park masterplan on nearly5ha, with tree-lined paths, communal allotments, private gardens and mixed housing; both building and landscape design required."
+      },
+      "eligibility": {
+        "zh": "面向学生、设计者、建筑师等，无国籍或居住地限制。单次报名团队不限人数；月度会员最多领队加4人。完整任务书未读。",
+        "en": "Open to students, designers, architects and interested entrants; no nationality/residence restrictions. Single-entry teams unlimited; monthly-membership teams leader+4. Full brief unread."
+      },
+      "eligibilityTags": [
+        "open",
+        "student"
+      ],
+      "submissionDeadline": "2027-02-26T15:00:00+01:00",
+      "fee": "paid",
+      "feeText": {
+        "zh": "含VAT早鸟69欧元至1月22日15:00CET；常规99至2月19日、晚期139至2月26日同一时刻。早鸟优惠码MDT15XTVC至1月4日，结账核对。",
+        "en": "VAT-inclusive early EUR69 to22 January15:00CET; standard99 to19 February, late139 to26 February same time. Early promo MDT15XTVC to4 January; confirm at checkout."
+      },
+      "prize": {
+        "zh": "现金一等奖8000、二等3000、三等2000欧元；另2000欧元为优惠券估值，非现金。",
+        "en": "Cash prizes EUR8,000/3,000/2,000; additional EUR2,000 coupon value, not cash."
+      },
+      "notes": {
+        "zh": "实读主办方正文、赛程、费用与资格FAQ。这是住宅与公共公园整体设计，非独立景观招标；未承诺后续委托。完整任务书/地块包未取得，不能宣称核对所有技术条件；图纸2张A1、报告及可编辑DWG。上传显示维护中，报名入口仍展示。",
+        "en": "Organizer body, timetable, fees and eligibility FAQs read. Integrated housing/public-park design, not a standalone landscape procurement; no follow-on commission promised. Full brief/site pack not obtained, technical conditions incompletely verified;2 A1 boards, report and editable DWG. Upload shows maintenance, registration link displayed."
+      },
+      "sources": [
+        {
+          "name": "主办方正文与FAQ / Organizer call and FAQs",
+          "url": "https://www.terravivacompetitions.com/mediterranean-layers-competition-2026/",
+          "kind": "official",
+          "group": "organizer"
+        }
+      ]
     }
   ]
 }
