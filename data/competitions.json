@@ -6,11 +6,15 @@
     "status": "enabled",
     "taskId": "Automation_181c60c7f7bc81918524186435f17f0a",
     "nextRunAt": "2026-12-25T00:12:08Z",
-    "lastRunStatus": "partial",
-    "lastAttemptAt": "2026-12-23T00:12:08Z",
+    "lastRunStatus": "failed",
+    "lastAttemptAt": "2026-12-25T00:24:00Z",
     "researchTarget": {
       "zh": "至少30条未过当前提交截止的相关机会；不得为数量编造或保留过期条目。",
       "en": "Target at least 30 relevant non-expired opportunities; never invent or retain expired entries to meet the number."
+    },
+    "lastError": {
+      "zh": "2026年12月25日研究失败：执行环境不可用（配置能力查询失败），本轮没有独立互联网检索/浏览工具。新增0条、复核0条，30条研究目标未完成。保留12月23日成功数据、runSummary、来源及条目核查时间，不前移updatedAt。",
+      "en": "25 December2026 research failed: execution environment unavailable (configuration-capabilities query failed), with no independent internet search/browser tool available. Zero additions/rechecks;30-entry research target not completed.23 December successful data, runSummary and source/item check times retained; updatedAt not advanced."
     }
   },
   "runSummary": {
